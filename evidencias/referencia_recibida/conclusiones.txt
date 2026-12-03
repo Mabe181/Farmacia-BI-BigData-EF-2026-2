@@ -1,0 +1,11 @@
+C1. Se integraron 337,690 registros reales de 2022–2024, con 95,576 pagadores residentes con monto válido. Los nulos y códigos especiales se trataron según el diccionario, sin imputar demanda.
+
+C2. El 11.67% de pagadores supera los límites IQR de gasto. Conservar los extremos y presentar mediana reduce el riesgo de ocultar gasto elevado real; no se los declara errores.
+
+C3. La media ponderada entre pagadores cambió de S/ 45.08 a S/ 42.45. La variación es nominal y sirve como contexto, no como crecimiento de ventas del T2.
+
+C4. La correlación Spearman edad–medicinas fue 0.1687 y medicinas–consulta 0.5452, en 10,865 casos completos. Son relaciones descriptivas sin prueba de causalidad ni ajuste por diseño muestral.
+
+C5. DF-P2 obtuvo la menor mediana DataFrame observada (0.2875 s). SQL y RDD conciliaron exactamente en 75 grupos; la elección de particiones depende del equipo y la carga.
+
+C6. La carga máxima usó 764,608 filas replicadas únicamente para rendimiento. La igualdad de resultados al multiplicar por ocho valida la agregación, pero no demuestra resiliencia ni escalabilidad multinodo.

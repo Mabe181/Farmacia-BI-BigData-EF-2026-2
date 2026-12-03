@@ -1,0 +1,221 @@
+{
+  "entorno": {
+    "inicio_utc": "2026-12-03T22:46:59.357822+00:00",
+    "python": "3.12.14",
+    "java": "openjdk version \"17.0.21.1\" 2026-11-17 LTS",
+    "dependencias": {
+      "pyspark": "3.5.9",
+      "pandas": "2.2.3",
+      "matplotlib": "3.9.4",
+      "numpy": "1.26.4",
+      "pyarrow": "18.1.0"
+    },
+    "version_codigo": "ef-2026.2-g7-v1",
+    "procesador": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+    "particiones_shuffle_df": 4,
+    "spark": "3.5.9",
+    "os": "Windows-11-10.0.26200-SP0",
+    "cpu_logicos": 12,
+    "master": "local[4]",
+    "paralelismo": 4,
+    "aqe": "false",
+    "driver_memory": "3g",
+    "semilla": 2026,
+    "responsable_ejecucion": "Ejecución técnica asistida por IA; validación académica a cargo del equipo"
+  },
+  "calidad": {
+    "filas_originales": 337690,
+    "claves_incompletas": 0,
+    "claves_duplicadas": 0,
+    "sin_catalogo": 0,
+    "residentes_peso_valido": 332598,
+    "pagadores_monto_valido": 95576,
+    "pago_no_clasificable": 292,
+    "pagadores_sin_monto": 540,
+    "codigos_missing": {
+      "gasto_missing": 561,
+      "edad_missing": 0
+    },
+    "fallos_cast": {
+      "GASTO_MED": 0,
+      "GASTO_CONSULTA": 0,
+      "EDAD": 0,
+      "PESO": 0
+    }
+  },
+  "n_correlacion": 10865,
+  "spearman": [
+    [
+      1.0,
+      0.1687002108325011,
+      0.0770101730563757
+    ],
+    [
+      0.1687002108325011,
+      1.0,
+      0.5452336762908093
+    ],
+    [
+      0.0770101730563757,
+      0.5452336762908093,
+      1.0
+    ]
+  ],
+  "pearson": [
+    [
+      1.0,
+      0.19222832847033408,
+      0.09604408564834013
+    ],
+    [
+      0.19222832847033408,
+      1.0,
+      0.416301075683179
+    ],
+    [
+      0.09604408564834013,
+      0.416301075683179,
+      1.0
+    ]
+  ],
+  "conciliacion": {
+    "grupos": 75,
+    "filas": 95576,
+    "centimos": 407793970
+  },
+  "atipicos": {
+    "q1": 6.0,
+    "q3": 40.0,
+    "limite_inferior": -45.0,
+    "limite_superior": 91.0,
+    "n": 11155,
+    "porcentaje": 11.671340085377082
+  },
+  "sensibilidad": [
+    {
+      "media_todos": 42.66698441672623,
+      "media_sin_extremos_superiores": 20.002927012534606
+    }
+  ],
+  "anual": [
+    {
+      "ANIO": 2022,
+      "n_pagadores": 32319,
+      "media_muestral": 42.642021722633075,
+      "mediana_muestral": 15.0,
+      "media_ponderada_soles": 45.08051984879497,
+      "meses": 12,
+      "porcentaje_pago_ponderado": 29.490711853372126,
+      "variacion_nominal_pct": null
+    },
+    {
+      "ANIO": 2023,
+      "n_pagadores": 32834,
+      "media_muestral": 43.69895239747285,
+      "mediana_muestral": 15.0,
+      "media_ponderada_soles": 44.5369105980241,
+      "meses": 12,
+      "porcentaje_pago_ponderado": 31.84868385786687,
+      "variacion_nominal_pct": -1.205862870690477
+    },
+    {
+      "ANIO": 2024,
+      "n_pagadores": 30423,
+      "media_muestral": 41.57975214609421,
+      "mediana_muestral": 15.0,
+      "media_ponderada_soles": 42.45250237483518,
+      "meses": 12,
+      "porcentaje_pago_ponderado": 29.91252450410279,
+      "variacion_nominal_pct": -4.680181438721975
+    }
+  ],
+  "experimentos": [
+    {
+      "escenario": "DF-P2",
+      "n": 3,
+      "mediana_s": 0.4729796000174247,
+      "media_s": 0.520248666657911,
+      "sd_s": 0.08752312082452857,
+      "min_s": 0.46652349998475984,
+      "max_s": 0.6212428999715485,
+      "filas": 95576,
+      "cv_pct": 16.82332438961911,
+      "filas_por_s_mediana": 202072.14010176962
+    },
+    {
+      "escenario": "DF-P4",
+      "n": 3,
+      "mediana_s": 0.4875867000082508,
+      "media_s": 0.5069060666719452,
+      "sd_s": 0.07801513204339804,
+      "min_s": 0.44036579999374226,
+      "max_s": 0.5927657000138424,
+      "filas": 95576,
+      "cv_pct": 15.39045144115175,
+      "filas_por_s_mediana": 196018.47219865245
+    },
+    {
+      "escenario": "DF-P8",
+      "n": 3,
+      "mediana_s": 0.7078351000091061,
+      "media_s": 0.7288909333292395,
+      "sd_s": 0.10428418077546205,
+      "min_s": 0.6367412999970838,
+      "max_s": 0.8420963999815285,
+      "filas": 95576,
+      "cv_pct": 14.307240769087322,
+      "filas_por_s_mediana": 135025.79908621433
+    },
+    {
+      "escenario": "RDD-P4",
+      "n": 3,
+      "mediana_s": 6.449483199976385,
+      "media_s": 6.466438333329279,
+      "sd_s": 0.09022080655533912,
+      "min_s": 6.385897999978624,
+      "max_s": 6.563933800032828,
+      "filas": 95576,
+      "cv_pct": 1.3952163757647478,
+      "filas_por_s_mediana": 14819.171867964546
+    }
+  ],
+  "escala": [
+    {
+      "escenario": "ESC-1",
+      "n": 3,
+      "mediana_s": 0.5253221000311896,
+      "media_s": 0.513063466680857,
+      "sd_s": 0.022315237852098487,
+      "min_s": 0.48730600002454594,
+      "max_s": 0.5265622999868356,
+      "filas": 95576,
+      "cv_pct": 4.349410804176266,
+      "filas_por_s_mediana": 181937.90056486378
+    },
+    {
+      "escenario": "ESC-4",
+      "n": 3,
+      "mediana_s": 0.5934628000250086,
+      "media_s": 0.5652692333484689,
+      "sd_s": 0.05998742386743233,
+      "min_s": 0.49637890001758933,
+      "max_s": 0.6059660000028089,
+      "filas": 382304,
+      "cv_pct": 10.612186251865607,
+      "filas_por_s_mediana": 644192.0200961032
+    },
+    {
+      "escenario": "ESC-8",
+      "n": 3,
+      "mediana_s": 0.6927123999921605,
+      "media_s": 0.7073184999753721,
+      "sd_s": 0.05954931106927416,
+      "min_s": 0.6564311999827623,
+      "max_s": 0.7728118999511935,
+      "filas": 764608,
+      "cv_pct": 8.419023547574055,
+      "filas_por_s_mediana": 1103788.5275457075
+    }
+  ],
+  "fin_utc": "2026-12-03T22:49:26.056751+00:00"
+}

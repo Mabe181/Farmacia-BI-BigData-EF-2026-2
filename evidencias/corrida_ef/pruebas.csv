@@ -1,0 +1,8 @@
+﻿id,criterio,resultado
+T01,Tres años y doce meses por año,True
+T02,Clave personal anual completa y única,True
+T03,Unión territorial con cardinalidad y cobertura,True
+T04,Conciliación SQL y RDD exacta,True
+T05,Tres repeticiones por escenario y tiempos positivos,True
+T06,Todas las corridas y escalas concilian,True
+T07,Parquet recupera filas e importe,True

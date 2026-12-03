@@ -1,0 +1,42 @@
+{
+  "insumos_originales_sha256": {
+    "2026-2_ISC-Informe_Proyecto_Final_BASAV(1).docx": "45af13c7601459aad0fa532694da8e7b043714b782575a1e2edf665cd5d09bc7",
+    "Consigna_aula_virtual.webp": "e2158516cbebe4df0a24bf218cab22cce53086234b53f45535bb0ceeaff1092d",
+    "EF_Farmacia_ENAHO_Spark.ipynb": "afbdad03ee3fcc4d28caeffc63ddd024fe4155beb644a546c6112d4ea0a6404b",
+    "EF_Informe_Medicion_BASAV(1).docx": "96ab75ce7176983dfe40c0c1bf39e81030555c9e7538a81cbc18869df463bf20",
+    "Evidencias_EF_Farmacia.zip": "9f8e29a6d55c028ded14b08a52fb0f18a8ed0e87b2b26e52e7aa86040d700165",
+    "Informe_Medicion_RE6_Farmacia.pdf": "504dd8c6c21886a80ea2353f1dee30113b24fe18745d0edbd5e1679abb956078",
+    "Informe_Proyecto_Final_Farmacia.pdf": "f9a7d744955ab3fe247569e01a26705a0d14ab5495687401eab57a6153f42187",
+    "LEEME_PRIMERO.txt": "c8857d40d8b97bb389f0a30d8e37247b2bdb4f832c6c0a5f2ca125d5e97272d7",
+    "PROMPT_CODEX.txt": "1450eaff6f442d9bc98b742033b3a017ea30668bcfb3e1f23f51a655fa8a1040"
+  },
+  "sha256_archivos_fuente_corrida_nueva": "verificado",
+  "corrida_nueva": {
+    "filas": 337690,
+    "pagadores": 95576,
+    "grupos": 75,
+    "repeticiones": 21,
+    "pruebas": 7,
+    "graficos": 7
+  },
+  "corrida_recibida": {
+    "filas": 337690,
+    "pagadores": 95576,
+    "grupos": 75,
+    "repeticiones": 21,
+    "pruebas": 7,
+    "graficos": 7
+  },
+  "agregados_y_correlaciones_conciliados": true,
+  "informe_paginas": 66,
+  "re6_paginas": 4,
+  "anexos_t2_paginas": 41,
+  "presentacion": {
+    "diapositivas": 16,
+    "aspecto": "16:9",
+    "notas": 16,
+    "texto_editable": true
+  },
+  "local": true,
+  "bi_ejecutado": false
+}

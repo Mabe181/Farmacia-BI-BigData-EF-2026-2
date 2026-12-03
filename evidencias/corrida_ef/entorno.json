@@ -1,0 +1,24 @@
+{
+  "inicio_utc": "2026-12-03T22:46:59.357822+00:00",
+  "python": "3.12.14",
+  "java": "openjdk version \"17.0.21.1\" 2026-11-17 LTS",
+  "dependencias": {
+    "pyspark": "3.5.9",
+    "pandas": "2.2.3",
+    "matplotlib": "3.9.4",
+    "numpy": "1.26.4",
+    "pyarrow": "18.1.0"
+  },
+  "version_codigo": "ef-2026.2-g7-v1",
+  "procesador": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+  "particiones_shuffle_df": 4,
+  "spark": "3.5.9",
+  "os": "Windows-11-10.0.26200-SP0",
+  "cpu_logicos": 12,
+  "master": "local[4]",
+  "paralelismo": 4,
+  "aqe": "false",
+  "driver_memory": "3g",
+  "semilla": 2026,
+  "responsable_ejecucion": "Ejecución técnica asistida por IA; validación académica a cargo del equipo"
+}

@@ -1,0 +1,12 @@
+Inicio UTC: 2026-12-03T22:44:45.859888+00:00
+
+Celda 1 | ejecución 1
+{"iopub.status.busy": "2026-12-03T22:44:48.186233Z", "iopub.execute_input": "2026-12-03T22:44:48.186233Z", "iopub.status.idle": "2026-12-03T22:44:48.444578Z", "shell.execute_reply": "2026-12-03T22:44:48.444578Z"}
+Python 3.12.14 | openjdk version "17.0.21.1" 2026-11-17 LTS
+
+
+Celda 3 | ejecución 2
+{"iopub.status.busy": "2026-12-03T22:44:48.449678Z", "iopub.execute_input": "2026-12-03T22:44:48.449678Z", "shell.execute_reply": "2026-12-03T22:44:59.547274Z", "iopub.status.idle": "2026-12-03T22:44:59.548561Z"}
+PySparkRuntimeError [JAVA_GATEWAY_EXITED] Java gateway process exited before sending its port number.
+
+Estado: fallida | Fin UTC: 2026-12-03T22:45:00.353767+00:00

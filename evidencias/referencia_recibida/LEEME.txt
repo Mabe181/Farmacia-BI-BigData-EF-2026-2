@@ -1,0 +1,20 @@
+EVIDENCIAS COMPLEMENTARIAS DEL EXAMEN FINAL
+
+Los tres archivos de entrega obligatoria son los dos PDF y el notebook .ipynb.
+Este ZIP es complementario y no los reemplaza. No contiene microdatos.
+
+Abrir el notebook en Jupyter o Google Colab y ejecutar todas las celdas en orden.
+Usar Python 3.10-3.12, Java compatible con Spark 3.5.9, 8 GB RAM y 4 GB libres.
+En Windows con Python 3.12 usar Spark 3.5.9 o superior dentro de la rama 3.5;
+3.5.8 presenta un fallo de workers Python corregido en 3.5.9.
+El notebook usa enlaces oficiales INEI y verifica SHA-256 antes del procesamiento.
+La primera descarga son tres ZIP 2022-2024; las siguientes reutilizan los ZIP locales.
+
+CSV: métricas reales, datos agregados, pruebas y registro de fuentes.
+PNG: gráficos exportados de la misma ejecución.
+JSON: entorno, métricas y controles.
+Los Parquet procesados se regeneran con el notebook y no se adjuntan.
+
+Pendiente de confirmación por el equipo: NRC, número de grupo, aportes individuales,
+revisión humana final y evidencias BI que el T2 recibido dejó pendientes.
+No se inventaron firmas, resultados BI ni validaciones personales.

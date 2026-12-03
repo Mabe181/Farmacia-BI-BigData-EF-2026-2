@@ -1,0 +1,68 @@
+Inicio UTC: 2026-12-03T22:45:46.234058+00:00
+
+Celda 1 | ejecución 1
+{"iopub.status.busy": "2026-12-03T22:45:47.621773Z", "iopub.execute_input": "2026-12-03T22:45:47.623285Z", "iopub.status.idle": "2026-12-03T22:45:47.725762Z", "shell.execute_reply": "2026-12-03T22:45:47.725762Z"}
+Python 3.12.14 | openjdk version "17.0.21.1" 2026-11-17 LTS
+
+
+Celda 3 | ejecución 2
+{"iopub.status.busy": "2026-12-03T22:45:47.730302Z", "iopub.execute_input": "2026-12-03T22:45:47.730302Z", "iopub.status.idle": "2026-12-03T22:45:53.697204Z", "shell.execute_reply": "2026-12-03T22:45:53.696201Z"}
+Directorio de corrida: 20261203T224548895645Z
+{
+  "inicio_utc": "2026-12-03T22:45:48.895645+00:00",
+  "python": "3.12.14",
+  "java": "openjdk version \"17.0.21.1\" 2026-11-17 LTS",
+  "dependencias": {
+    "pyspark": "3.5.9",
+    "pandas": "2.2.3",
+    "matplotlib": "3.9.4",
+    "numpy": "1.26.4",
+    "pyarrow": "18.1.0"
+  },
+  "version_codigo": "ef-2026.2-g7-v1",
+  "procesador": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+  "particiones_shuffle_df": 4,
+  "spark": "3.5.9",
+  "os": "Windows-11-10.0.26200-SP0",
+  "cpu_logicos": 12,
+  "master": "local[4]",
+  "paralelismo": 4,
+  "aqe": "false",
+  "driver_memory": "3g",
+  "semilla": 2026,
+  "responsable_ejecucion": "Ejecución técnica asistida por IA; validación académica a cargo del equipo"
+}
+
+
+Celda 5 | ejecución 3
+{"iopub.status.busy": "2026-12-03T22:45:53.699716Z", "iopub.execute_input": "2026-12-03T22:45:53.700747Z", "iopub.status.idle": "2026-12-03T22:45:58.868912Z", "shell.execute_reply": "2026-12-03T22:45:58.867894Z"}
+CSV originales, MiB: 633.73
+
+
+Celda 7 | ejecución 4
+{"iopub.status.busy": "2026-12-03T22:45:58.872900Z", "iopub.execute_input": "2026-12-03T22:45:58.873900Z", "shell.execute_reply": "2026-12-03T22:46:17.741892Z", "iopub.status.idle": "2026-12-03T22:46:17.743937Z"}
+root
+ |-- ANIO: string (nullable = true)
+ |-- MES: string (nullable = true)
+ |-- CONGLOME: string (nullable = true)
+ |-- VIVIENDA: string (nullable = true)
+ |-- HOGAR: string (nullable = true)
+ |-- CODPERSO: string (nullable = true)
+ |-- UBIGEO: string (nullable = true)
+ |-- MIEMBRO: string (nullable = true)
+ |-- AUSENTE: string (nullable = true)
+ |-- PRESENTE: string (nullable = true)
+ |-- SEXO: string (nullable = true)
+ |-- EDAD: string (nullable = true)
+ |-- CRONICA: string (nullable = true)
+ |-- RECIBIO_MED: string (nullable = true)
+ |-- PAGO_MED: string (nullable = true)
+ |-- GASTO_MED: string (nullable = true)
+ |-- GASTO_CONSULTA: string (nullable = true)
+ |-- GASTO_MED_ANUAL_INEI: string (nullable = true)
+ |-- PESO: string (nullable = true)
+
+
+ModuleNotFoundError No module named 'distutils'
+
+Estado: fallida | Fin UTC: 2026-12-03T22:46:18.430175+00:00

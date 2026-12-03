@@ -1,0 +1,5 @@
+﻿control,antes,despues,decision
+Claves duplicadas,0,0,Detener si hay duplicados; no borrar arbitrariamente
+Gasto con sentinel 99999.9,561,0,"Convertir a nulo, excluir solo del análisis de monto"
+Edad con sentinel 99,0,0,"Convertir a nulo, conservar la persona para otros indicadores"
+Ubigeos sin departamento,0,0,No inventar correspondencias territoriales

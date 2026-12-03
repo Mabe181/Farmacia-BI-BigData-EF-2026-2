@@ -1,0 +1,58 @@
+# Proyecto Farmacia / Examen Final UPN
+
+Grupo 7 · NRC 21432 · 2026-2 · Base de Datos Avanzadas y Big Data  
+Docente: Jorge Ricardo Pérez Vigil. Trujillo, Perú.  
+Versión de entrega: **ef-2026.2-g7-v1**. Rama local main. La etiqueta identifica el primer cierre reproducible de esta carpeta. El repositorio se mantiene local.
+
+## Arquitectura y alcance
+
+- **BI histórico:** SQL Server operacional → SSIS → Data Mart → SSAS multidimensional → Power BI Live. El informe preserva las 22 diapositivas y 19 páginas de T2. El grupo señala que no entregó informe en el parcial.
+- **Big Data reproducido:** ZIP oficiales del INEI → CSV de Salud 2022–2024 → Spark local (tipado, filtros, catálogo por broadcast, agregados SQL/RDD) → Parquet por año y reportes agregados. Cada corrida conserva métricas, configuraciones, planes y huellas.
+- **BI pendiente:** faltan respaldos y proyectos fuente de SQL Server, SSIS, SSAS y Power BI. La guía de recuperación incluye la automatización y los experimentos faltantes. No se obtuvo aceptación docente ni evidencia de aportes individuales.
+
+## Instalación y ejecución
+
+Se verificaron Python 3.12.14, Java 17 y Spark 3.5.9 en Windows. Use Python 3.10–3.12, Java 17, al menos 8 GB de memoria recomendada y 4 GB libres para dependencias, fuentes, temporales y salidas. Configure JAVA_HOME con el directorio de Java y revise java -version. En Windows conviene una ruta local corta, idealmente sin espacios ni caracteres no ASCII, para el proyecto, el entorno virtual, TEMP y JAVA_HOME. En una ruta profunda, la compilación del paquete PySpark puede fallar. Con Python 3.12, setuptools provee la compatibilidad de distutils que usa toPandas.
+
+Ejemplo PowerShell, desde esta carpeta:
+
+    py -3.12 -m venv .venv
+    .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+    .\.venv\Scripts\python.exe scripts\ejecutar_notebook.py notebooks\EF_Farmacia_ENAHO_Spark.ipynb --workdir .\trabajo_local --out .\trabajo_local\ejecutado.ipynb
+
+El ejecutor usa el kernel Python del entorno de ejecución. Para Jupyter, instale JupyterLab en el entorno o registre este kernel con python -m ipykernel install --user --name farmacia-spark. Abra el notebook, seleccione el kernel y ejecute las celdas en orden. En Colab, compruebe Python y Java compatibles, instale previamente las dependencias fijadas y reinicie el kernel. El flujo también admite reutilizar los tres ZIP como 2022.zip, 2023.zip y 2024.zip en trabajo_local/datos_enaho/. El código valida las huellas antes de extraer.
+
+Cada corrida escribe en trabajo_local/resultados_farmacia/<ID UTC>/. El ejecutor conserva una copia del notebook ejecutado y un .log, incluso al fallar. Use un valor nuevo para --out en cada corrida. El archivo MANIFIESTO_CORRIDA_SHA256.json indica que se llegó al final. La distribución incluye el resultado del 3 de diciembre de 2026 a las 17:46:59 de Lima en evidencias/corrida_ef/. Sus Parquet se regeneran localmente.
+
+    .\.venv\Scripts\python.exe scripts\verificar_resultados.py evidencias\corrida_ef notebooks\EF_Farmacia_ENAHO_Spark.ipynb
+    git log -1 --oneline
+    git tag --list
+
+## Resultados de la corrida nueva
+
+| Indicador | Resultado |
+| --- | --- |
+| Registros, residentes con factor válido y pagadores válidos | 337 690; 332 598; 95 576 |
+| Media ponderada de cuatro semanas (2022 / 2023 / 2024) | S/ 45,08 / S/ 44,54 / S/ 42,45, a precios corrientes |
+| Atípicos IQR y casos completos de correlación | 11 155 (11,67 %) y 10 865 |
+| Spearman / Pearson, medicinas y consulta | 0,5452 / 0,4163 |
+| Medianas DF-P2 / DF-P4 / DF-P8 / RDD-P4 | 0,4730 / 0,4876 / 0,7078 / 6,4495 s |
+| Escalas 1× / 4× / 8× | 95 576 / 382 304 / 764 608 filas |
+| Aceptación técnica de Spark | T01 a T07 satisfechas, 75 grupos conciliados, 21 repeticiones medidas |
+
+La corrida recibida registró 0,2875 s en DF-P2. Se conservan sus métricas por separado. Tres repeticiones y el entorno local limitan las inferencias de rendimiento. La replicación compara carga en una máquina. Las cifras ENAHO son descriptivas, nominales y condicionadas a la población del indicador. Carecen de estimación de incertidumbre bajo el diseño complejo.
+
+## Carpetas
+
+- docs/ contiene el informe, RE6, checklist y auditoría.
+- notebooks/ guarda el notebook ejecutado y su código editable.
+- sql/ contiene una consulta Spark SQL y un guion de validación para SQL Server.
+- bi/ documenta artefactos faltantes y el protocolo de cierre.
+- datasets/ identifica fuentes y huellas. Los microdatos se descargan directamente del INEI.
+- evidencias/ contiene tablas, gráficos, logs, huellas y corridas separadas.
+- scripts/ contiene el ejecutor y el cotejo técnico.
+- presentacion/ contiene el PPTX, guion y preguntas.
+
+## Uso responsable de IA y privacidad
+
+Codex asistió en auditoría, revisión de código, ejecución local, redacción y preparación de los archivos. La entrega documenta verificaciones técnicas y límites. La revisión y responsabilidad académica corresponden al equipo. El turno propuesto de sustentación no acredita trabajo previo. Se versionan agregados y documentos académicos. Los respaldos, microdatos, Parquet por persona y credenciales se mantienen fuera de Git. Consulte la documentación del INEI antes de redistribuir microdatos. El repositorio conserva material del curso y requiere revisión de permisos antes de publicarlo.
