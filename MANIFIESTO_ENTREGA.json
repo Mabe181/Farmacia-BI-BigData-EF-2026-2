@@ -3,7 +3,7 @@
   "repositorio": "Repositorio_Farmacia_Publicacion",
   "rama": "main",
   "etiqueta": "ef-2026.2-g7-v1",
-  "remoto": null,
+  "remoto": "https://github.com/Mabe181/Farmacia-BI-BigData-EF-2026-2",
   "grupo": 7,
   "nrc": 21432,
   "periodo": "2026-2",
@@ -47,15 +47,60 @@
       "bytes": 4681
     }
   },
-  "entrega": {},
+  "entrega": {
+    "Checklist_Cumplimiento.md": {
+      "sha256": "7f3fd5e9e7a3be9625d5dc476c540bc38a69ac34913fd3b33472eb0937232e0c",
+      "bytes": 1998
+    },
+    "EF_Farmacia_ENAHO_Spark.ipynb": {
+      "sha256": "606188c5ffcf282dd412744837b30a684b71b53815c8bc7c40a66256a98b7c98",
+      "bytes": 507909
+    },
+    "Evidencias_EF_Farmacia.zip": {
+      "sha256": "e6faaad3cd9266b1ad317e32922e31d4d3d62df63c2570e7698943ac59e825e4",
+      "bytes": 749943
+    },
+    "Guion_Sustentacion.pdf": {
+      "sha256": "48a55d6a23a08653a1e92b7f86d80182499c3506c3a43c3ed1f02260cdfe12f5",
+      "bytes": 62685
+    },
+    "Informe_Medicion_RE6_Farmacia.docx": {
+      "sha256": "dcfce33efb2fcea441fd8eac4fba0a5e4a9e42e2517e5239e10a63829e2d1214",
+      "bytes": 36724
+    },
+    "Informe_Medicion_RE6_Farmacia.pdf": {
+      "sha256": "af04676826afc6227226ee98c3375840bb0a552410d9fc22cfb97bd81ed253be",
+      "bytes": 295966
+    },
+    "Informe_Proyecto_Final_Farmacia.docx": {
+      "sha256": "559eb94680b2968abe206e5b9c8397a347b7b06fb3e18716fef7721541513c10",
+      "bytes": 9182741
+    },
+    "Informe_Proyecto_Final_Farmacia.pdf": {
+      "sha256": "11f1ed7f0b5a2e4e05a982620f28d7507cdd06d2867fb9842cf152c04b964033",
+      "bytes": 9964888
+    },
+    "Preguntas_y_Respuestas.pdf": {
+      "sha256": "818b5ea07d4529815ecf80d816e029cdbaec6e478396ff4bb5fc984450e979d3",
+      "bytes": 64600
+    },
+    "Presentacion_Examen_Final.pptx": {
+      "sha256": "0e40dc05f0782641f87269a9074c4d5c274f953696a7a078cc14eb96fcb7a68c",
+      "bytes": 88079
+    },
+    "README.md": {
+      "sha256": "561a83efcceaf6868bcc16e51887e04542422e960d81fc8e79da3f71e7f65ee8",
+      "bytes": 5760
+    }
+  },
   "repositorio_archivos": {
     ".gitignore": {
       "sha256": "f1b91ecf19d02c5a46d1bc5db43af6c2a90dca8fe4c058c16799ea889c68c40e",
       "bytes": 268
     },
     "README.md": {
-      "sha256": "d4a98488b8ed91e7617e4791ef938ca9b5e777f97e63abe29b5dcc3f7eab5129",
-      "bytes": 5398
+      "sha256": "561a83efcceaf6868bcc16e51887e04542422e960d81fc8e79da3f71e7f65ee8",
+      "bytes": 5760
     },
     "VERSION": {
       "sha256": "1653af51baec2f48140af49bee25f1e3c8be753ded38374a60ae6201ea387b1f",
@@ -70,40 +115,40 @@
       "bytes": 1239
     },
     "docs/Auditoria_Entrega.md": {
-      "sha256": "70862cc7e5466945a6cb9d7a1103b40b932eb03c754824d1bd64379d3cce8f19",
-      "bytes": 5866
+      "sha256": "fc4c52ccf022d9d88f94e50e8f74747d8622ff3b2cd972ef9fca6912e743d1d1",
+      "bytes": 6731
     },
     "docs/Checklist_Cumplimiento.md": {
-      "sha256": "bec18452b2b6be0bc6ac0d4940315e4c22f58c32a40e2c77a6d2d26b38448379",
-      "bytes": 2003
+      "sha256": "7f3fd5e9e7a3be9625d5dc476c540bc38a69ac34913fd3b33472eb0937232e0c",
+      "bytes": 1998
     },
     "docs/Informe_Medicion_RE6_Farmacia.docx": {
-      "sha256": "ac891f73555e4eaa3433e572481a61c19ee183a9df28922e44b7d3cbcafc7ca5",
-      "bytes": 36483
+      "sha256": "dcfce33efb2fcea441fd8eac4fba0a5e4a9e42e2517e5239e10a63829e2d1214",
+      "bytes": 36724
     },
     "docs/Informe_Medicion_RE6_Farmacia.pdf": {
-      "sha256": "5c0d4c2bb718128e1145fea8bc05fa79a837751fe09c914630829c5411b4a771",
-      "bytes": 295135
+      "sha256": "af04676826afc6227226ee98c3375840bb0a552410d9fc22cfb97bd81ed253be",
+      "bytes": 295966
     },
     "docs/Informe_Proyecto_Final_Farmacia.docx": {
-      "sha256": "3ce72300edce9ac530319d18efdc43618d777eed8699f6973a6f48658a8cbe4e",
-      "bytes": 9182433
+      "sha256": "559eb94680b2968abe206e5b9c8397a347b7b06fb3e18716fef7721541513c10",
+      "bytes": 9182741
     },
     "docs/Informe_Proyecto_Final_Farmacia.pdf": {
-      "sha256": "c56fe9cd42749c04571d903287188d6ce19c5cba84e113f91ba4ba70b534b0b9",
-      "bytes": 9962699
+      "sha256": "11f1ed7f0b5a2e4e05a982620f28d7507cdd06d2867fb9842cf152c04b964033",
+      "bytes": 9964888
     },
     "evidencias/MANIFIESTO_SHA256.json": {
-      "sha256": "067c9b43c0fb6f6f8de2726b9ee74b9bb406ddef8534ddb6017351d991463b58",
-      "bytes": 6975
+      "sha256": "d0d41c9756d72375d5b2d20349c06852bc2f603997a924f6740aab52c0c8dc9a",
+      "bytes": 7083
     },
     "evidencias/README.md": {
       "sha256": "9b4478ae8f358b766075ec65b652779a33789bd883a8f67704b9c23725bdf32b",
       "bytes": 920
     },
     "evidencias/auditoria/Auditoria_Entrega.md": {
-      "sha256": "70862cc7e5466945a6cb9d7a1103b40b932eb03c754824d1bd64379d3cce8f19",
-      "bytes": 5866
+      "sha256": "fc4c52ccf022d9d88f94e50e8f74747d8622ff3b2cd972ef9fca6912e743d1d1",
+      "bytes": 6731
     },
     "evidencias/auditoria/comparacion_benchmarks.csv": {
       "sha256": "497d8351e81cc07f224be3329e5d410969fda49789271c73e917c5d86bce2c86",
@@ -128,6 +173,10 @@
     "evidencias/auditoria/paginas_fisicas_final.json": {
       "sha256": "d977a03753494d180af592f07e557f56f9712274d26fbba97248f487672a7686",
       "bytes": 723
+    },
+    "evidencias/auditoria/publicacion_github.json": {
+      "sha256": "8ecc6aa61d3414ef786732056e55c2fd0df8a40f10a39c78d1100d4633121de1",
+      "bytes": 1540
     },
     "evidencias/auditoria/spark_proceso_final.log": {
       "sha256": "6cbba15cfe10153a0c8f9c2ad312ead4e964627865c484767de3bfda9b245010",
@@ -449,5 +498,9 @@
   },
   "bi_experimental": "pendiente por falta de artefactos ejecutables",
   "alcance_huellas": "Se excluyen el propio manifiesto, .git y cachés de Python.",
-  "estado": "Copia saneada previa a la sincronización de publicación."
+  "visibilidad_remota": "private",
+  "commit_version_sha": "3fe503c17f9e480e634aea486fb272e110b6bc5e",
+  "commit_original_local_sha": "5427dddeb086533172217d56d283443b16923a07",
+  "referencia_saneada": "refs/tags/ef-2026.2-g7-v1",
+  "estado": "Entrega sincronizada con la copia saneada. El original se conserva localmente."
 }

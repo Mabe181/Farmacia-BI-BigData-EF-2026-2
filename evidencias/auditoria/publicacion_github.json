@@ -1,0 +1,47 @@
+{
+  "repositorio": "https://github.com/Mabe181/Farmacia-BI-BigData-EF-2026-2",
+  "visibilidad": "private",
+  "etiqueta": "ef-2026.2-g7-v1",
+  "commit_version_sha": "3fe503c17f9e480e634aea486fb272e110b6bc5e",
+  "commit_original_local_sha": "5427dddeb086533172217d56d283443b16923a07",
+  "metadatos_autoria_version_conservados": true,
+  "original_local_conservado": true,
+  "resultado_verificacion": {
+    "filas": 337690,
+    "pagadores": 95576,
+    "grupos": 75,
+    "repeticiones": 21,
+    "pruebas": 7,
+    "graficos": 7
+  },
+  "paginas_informe": 66,
+  "paginas_re6": 4,
+  "paginas_t2_preservadas": 41,
+  "anexos_t2_pdf": [
+    [
+      25,
+      46
+    ],
+    [
+      48,
+      66
+    ]
+  ],
+  "saneamiento": {
+    "archivos": [
+      "evidencias/corrida_ef/plan_consulta_sql.txt",
+      "evidencias/corrida_ef/plan_DF-P2.txt",
+      "evidencias/corrida_ef/plan_DF-P4.txt",
+      "evidencias/corrida_ef/plan_DF-P8.txt",
+      "evidencias/corrida_ef/plan_union_territorial.txt",
+      "evidencias/auditoria/notebook_intento_03.log",
+      "evidencias/auditoria/spark_proceso_final.log",
+      "notebooks/EF_Farmacia_ENAHO_Spark.ipynb"
+    ],
+    "outputs_de_texto_del_notebook": 1,
+    "metodo": "Sustitución de rutas de origen y de entorno por marcadores.",
+    "datos_en_resultados": "Sin cambios",
+    "archivos_originales_conservados": 88
+  },
+  "nota_commit_version": "La etiqueta permite citar un SHA estable. El commit siguiente registra la URL y el SHA en la entrega sincronizada."
+}

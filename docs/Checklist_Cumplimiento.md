@@ -14,5 +14,5 @@
 | RE6 C6.1 a C6.3 | Entregado | DOCX y PDF con páginas físicas del informe final. El diseño, ejecución y conclusiones se sustentan con Spark y la brecha BI se declara. |
 | Conclusiones y recomendaciones | Entregado | Seis conclusiones y cinco recomendaciones con evidencias. |
 | PPTX, guion y preguntas | Entregado | 16 diapositivas 16:9 con notas y turnos propuestos, guion PDF y 18 preguntas con respuesta. |
-| Evidencias congeladas y Git | Verificado | ZIP, manifiestos SHA-256, scripts, rama y etiqueta local. Sin URL remota. |
-| Validación docente, aportes, porcentajes y publicación | Pendiente | Requiere confirmación documentada de quienes correspondan. Cualquier publicación externa requiere autorización del usuario. |
+| Evidencias congeladas y Git | Verificado | ZIP, manifiestos SHA-256, scripts, rama y etiqueta. [Repositorio privado](https://github.com/Mabe181/Farmacia-BI-BigData-EF-2026-2). |
+| Validación docente, aportes y porcentajes | Pendiente | Requiere confirmación documentada de quienes correspondan. |

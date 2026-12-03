@@ -30,3 +30,9 @@ El equipo informó que no presentó informe en el parcial. La regla visible de c
 - La nueva ejecución activa es 20261203T224659357822Z. Spark local[4], 12 CPU lógicas visibles, Java 17, Python 3.12.14. 12 corridas comparables y 9 de escala. Las medianas globales cambian entre equipos. Los resultados sociales coinciden a la precisión publicada.
 - Se recalcularon todas las medianas, medias, desviaciones, mínimos, máximos, CV y ritmos desde los CSV de repeticiones de ambas corridas. Se conciliaron los agregados mensuales y territoriales con el anual, las conclusiones con la celda de salida, las 15 celdas ejecutadas y los siete gráficos en cada notebook.
 - Se inspeccionaron los PDF y las 16 diapositivas renderizadas. El registro de páginas y la validación técnica acompañan la entrega. El aviso nativo de Hadoop en Windows no impidió la lectura ni la conciliación. La corrida no midió memoria máxima, tolerancia a fallos ni rendimiento multinodo.
+
+## Revisión de la copia para GitHub
+
+La segunda revisión encontró rutas absolutas del perfil de Windows en cinco planes, dos logs y una salida de texto del notebook. Las rutas se sustituyeron por marcadores. Se revalidaron tablas, gráficos, pruebas, los 41 folios históricos y las referencias del RE6. Se revisó el texto, los metadatos y los enlaces de los archivos versionados, además de los anexos visuales. El repositorio original y su etiqueta se conservan en local con sus huellas originales.
+
+La etiqueta ef-2026.2-g7-v1 del [repositorio privado](https://github.com/Mabe181/Farmacia-BI-BigData-EF-2026-2) apunta al commit saneado 3fe503c17f9e480e634aea486fb272e110b6bc5e. El siguiente commit incorpora el enlace y el SHA etiquetado a la documentación. La bitácora de publicación conserva el alcance del cotejo.

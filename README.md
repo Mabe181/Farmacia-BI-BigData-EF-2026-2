@@ -2,7 +2,8 @@
 
 Grupo 7 · NRC 21432 · 2026-2 · Base de Datos Avanzadas y Big Data  
 Docente: Jorge Ricardo Pérez Vigil. Trujillo, Perú.  
-Versión de entrega: **ef-2026.2-g7-v1**. Rama local main. La etiqueta identifica el primer cierre reproducible de esta carpeta. El repositorio se mantiene local.
+Versión de entrega **ef-2026.2-g7-v1**. Rama main del [repositorio privado en GitHub](https://github.com/Mabe181/Farmacia-BI-BigData-EF-2026-2).  
+La etiqueta identifica el [commit saneado 3fe503c17f9e480e634aea486fb272e110b6bc5e](https://github.com/Mabe181/Farmacia-BI-BigData-EF-2026-2/commit/3fe503c17f9e480e634aea486fb272e110b6bc5e). Esta copia conserva los metadatos de autoría del cierre original. El repositorio original se conserva en local. El acceso al remoto requiere permisos de GitHub.
 
 ## Arquitectura y alcance
 
@@ -55,4 +56,4 @@ La corrida recibida registró 0,2875 s en DF-P2. Se conservan sus métricas por 
 
 ## Uso responsable de IA y privacidad
 
-Codex asistió en auditoría, revisión de código, ejecución local, redacción y preparación de los archivos. La entrega documenta verificaciones técnicas y límites. La revisión y responsabilidad académica corresponden al equipo. El turno propuesto de sustentación no acredita trabajo previo. Se versionan agregados y documentos académicos. Los respaldos, microdatos, Parquet por persona y credenciales se mantienen fuera de Git. Consulte la documentación del INEI antes de redistribuir microdatos. El repositorio conserva material del curso y requiere revisión de permisos antes de publicarlo.
+Codex asistió en auditoría, revisión de código, ejecución local, redacción y preparación de los archivos. La entrega documenta verificaciones técnicas y límites. La revisión y responsabilidad académica corresponden al equipo. El turno propuesto de sustentación no acredita trabajo previo. Se versionan agregados y documentos académicos. Los respaldos, microdatos, Parquet por persona y credenciales se mantienen fuera de Git. Consulte la documentación del INEI antes de redistribuir microdatos. El repositorio privado conserva material académico del curso.
