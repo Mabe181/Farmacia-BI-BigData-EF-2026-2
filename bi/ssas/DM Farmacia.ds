@@ -4,12 +4,10 @@
   <Name>DM Farmacia</Name>
   <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
   <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
-  <ConnectionString>Provider=MSOLEDBSQL.1;Data Source=localhost;Initial Catalog=DM_Farmacia;Integrated Security=SSPI;</ConnectionString>
+  <ConnectionString>Provider=MSOLEDBSQL.1;Data Source=lpc:.\EFBI2025;Initial Catalog=Farmacia_EF_SSIS;Integrated Security=SSPI;Trust Server Certificate=True;</ConnectionString>
   <ConnectionStringSecurity>Unchanged</ConnectionStringSecurity>
   <ImpersonationInfo>
-    <ImpersonationMode>ImpersonateAccount</ImpersonationMode>
-    <Account/>
-    <ImpersonationInfoSecurity>PasswordRemoved</ImpersonationInfoSecurity>
+    <ImpersonationMode>ImpersonateServiceAccount</ImpersonationMode>
   </ImpersonationInfo>
   <Timeout>PT0S</Timeout>
 </DataSource>

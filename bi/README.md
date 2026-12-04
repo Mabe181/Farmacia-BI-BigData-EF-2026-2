@@ -43,3 +43,13 @@ Las copias de SQL Server 2025 LocalDB se verificaron, restauraron y revisaron co
 6. En la página 1, seleccionar el KPI. Configurar Indicador como Importe - Fact Ventas, Objetivo como Ventas_Anio_Anterior y Eje de tendencia como Año. Comparar primero una tabla de ventas con los mismos filtros de SSAS y SQL. Guardar captura y exportación agregada sin identificadores. Se acepta igualdad al céntimo en los importes y el mismo tratamiento de base ausente.
 
 La definición Power BI publicada contiene los visuales con el KPI corregido. Requiere reconectar y confirmar su funcionamiento en Desktop. El cubo saneado contiene una corrección MDX de base ausente y también requiere procesamiento.
+
+## Verificación BI del 3 de diciembre de 2026
+
+- SQL Server 2025 Enterprise Developer 17.0.1000.7 y SSAS 17.0.25.218 quedaron operativos en EFBI2025. VERIFYONLY y DBCC CHECKDB concluyeron sin errores reportados. El origen Farmacia_DB quedó en solo lectura y Farmacia_EF_SSIS se usó para las cargas del laboratorio.
+- DTExec 17.0.1000.7 ejecutó dos veces el paquete nativo con código 0. Ambas corridas dejaron 8 709 líneas de ventas por S/ 160 796,96. Los procedimientos SQL complementarios cargaron 825 líneas de compra y 346 lotes con existencias positivas al 23 de octubre de 2026.
+- El catálogo Cubo_Farmacia_EF se desplegó y quedó en estado Processed tras Process Full en modo multidimensional.
+- Power BI Desktop 2.160.1151.0 abrió el reporte en modo Live conectado a DM Farmacia. Las dos tablas de ventana usan los ocho valores ISO de Fecha de cada año, tal como SSAS expone ese atributo al reporte.
+- SQL Server, SSAS y Power BI coincidieron al céntimo en los tres casos. El total general fue S/ 160 796,96. Del 1 al 8 de octubre se verificaron S/ 4 291,18 en 2025 y S/ 2 636,72 en 2026. La conciliación utilizó la misma medida de ventas y todas las sucursales.
+
+La evidencia de esta actualización está en [cierre BI v3](../evidencias/bi/cierre_v3/). Consulte la [guía de EFBI2025](Guia_EFBI2025.md) para repetir las pruebas.

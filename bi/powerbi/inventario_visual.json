@@ -76,7 +76,39 @@
           }
         }
       ]
+    },
+    {
+      "pagina": "Conciliación de ventas",
+      "visuales": [
+        {
+          "tipo": "tableEx",
+          "roles": {
+            "Values": [
+              "Fact Ventas (Measures).Importe - Fact Ventas"
+            ]
+          },
+          "filtro": "Todas las fechas"
+        },
+        {
+          "tipo": "tableEx",
+          "roles": {
+            "Values": [
+              "Fact Ventas (Measures).Importe - Fact Ventas"
+            ]
+          },
+          "filtro": "2025-10-01 a 2025-10-08"
+        },
+        {
+          "tipo": "tableEx",
+          "roles": {
+            "Values": [
+              "Fact Ventas (Measures).Importe - Fact Ventas"
+            ]
+          },
+          "filtro": "2026-10-01 a 2026-10-08"
+        }
+      ]
     }
   ],
-  "validacion_runtime": "Pendiente"
+  "validacion_runtime": "Conexión Live comprobada en Power BI Desktop 2.160.1151.0. Los tres importes coincidieron con SQL Server y SSAS."
 }

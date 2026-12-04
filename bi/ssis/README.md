@@ -1,5 +1,5 @@
 # Paquete SSIS recuperado
 
-La copia fuente conserva cuatro flujos de dimensiones y seis tareas SQL. Package.dtsx tiene conexiones integradas al origen de solo lectura Farmacia_DB y al destino exclusivo Farmacia_EF_SSIS de FarmaciaEF2025. Se eliminaron campos de credenciales y datos personales de conexión. El proyecto indica TargetServerVersion SQLServer2025.
+La copia fuente conserva cuatro flujos de dimensiones y seis tareas SQL. Package.dtsx tiene conexiones integradas a Farmacia_DB, en solo lectura, y Farmacia_EF_SSIS, destino de prueba de EFBI2025. El proyecto tiene como destino SQL Server 2025.
 
-DTExec 16 validó el paquete. En ejecución, el equipo no dispone de la edición de Integration Services necesaria fuera de SSDT. DTExec 17 de SSMS no cargó las tareas Execute SQL. La bitácora documenta los códigos. La prueba programada exitosa usó los procedimientos SQL recuperados en otra copia, Farmacia_EF_ETL.
+El runtime de servidor DTExec 17.0.1000.7 ejecutó dos corridas con código 0. En ambas quedaron 8 709 líneas de ventas por S/ 160 796,96. Compras e inventario se cargaron con los procedimientos SQL complementarios. Consulte los [extractos de DTExec y sus resultados](../../evidencias/bi/cierre_v3/).

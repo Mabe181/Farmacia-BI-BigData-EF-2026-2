@@ -1,8 +1,8 @@
 {
-  "version": "ef-2026.2-g7-bi-v2",
+  "version": "ef-2026.2-g7-bi-v3",
   "repositorio": "Repositorio_Farmacia_Publicacion",
   "rama": "main",
-  "etiqueta": "ef-2026.2-g7-bi-v2",
+  "etiqueta": "ef-2026.2-g7-bi-v3",
   "remoto": "https://github.com/Mabe181/Farmacia-BI-BigData-EF-2026-2",
   "grupo": 7,
   "nrc": 21432,
@@ -53,48 +53,52 @@
   },
   "entrega": {
     "Checklist_Cumplimiento.md": {
-      "sha256": "05d77a9a159bace88c0666231c2386878750a853f660adfe8f6d3dd1d0f206ae",
-      "bytes": 2069
+      "sha256": "6cc481d49efbc5a19f75ea377488a3cb6b71b47689b17ccede6566a692c4de43",
+      "bytes": 3420
     },
     "EF_Farmacia_ENAHO_Spark.ipynb": {
       "sha256": "606188c5ffcf282dd412744837b30a684b71b53815c8bc7c40a66256a98b7c98",
       "bytes": 507909
     },
     "Evidencias_EF_Farmacia.zip": {
-      "sha256": "e1f372781f231966a025072fefff7344f7e5f7a3a801fb168e77cddefea3e440",
-      "bytes": 818247
+      "sha256": "04be7a6bde616d9db9dc285f4e92867484d4bc533256729ba004fecae34bcbaf",
+      "bytes": 926233
+    },
+    "Farmacia_EF2025_Reporte_Live.pbix": {
+      "sha256": "23dda4fdb9bb143bd350fb82db072825ff0921181f6f0fe07ad03b180ba9a2d7",
+      "bytes": 18315
     },
     "Guion_Sustentacion.pdf": {
-      "sha256": "4a91458917ac83198e20ceb34d556cea5725a79b4e1ad16056b35ad4637a8fab",
-      "bytes": 62814
+      "sha256": "deba860e2e675315e6027e9cf3350a3376c520eda7e74692d1b9d08fc98cb6fa",
+      "bytes": 62843
     },
     "Informe_Medicion_RE6_Farmacia.docx": {
-      "sha256": "1dae8fa5bddb1c15d390e37bf08c21fe188bf1e88cad4778fd725677ce612940",
-      "bytes": 37108
+      "sha256": "f0ebf8840ed825d63efee724ac35c087fd1888d885af55dda3feec630567323f",
+      "bytes": 37878
     },
     "Informe_Medicion_RE6_Farmacia.pdf": {
-      "sha256": "1b23081570936ff5998e7a71f02648e68c4f951becb2f4c431132b54cb94622c",
-      "bytes": 298773
+      "sha256": "152a100655bcaee5f232c6a7e6a92fc1568e33985818129330db490a27485f84",
+      "bytes": 374146
     },
     "Informe_Proyecto_Final_Farmacia.docx": {
-      "sha256": "0f7d19b54f09069163300774415cfd064062fba52abcec4da61a5d132ed7ac08",
-      "bytes": 9246257
+      "sha256": "e5a8a535a4a9f8a1530882e1e0cdc0337712b68c5f0da586398d8048d79b4868",
+      "bytes": 7178328
     },
     "Informe_Proyecto_Final_Farmacia.pdf": {
-      "sha256": "8853b690436052e93a7f39445e44e4fd3ce42037f9fff897db9ae968ae45cd42",
-      "bytes": 10074304
+      "sha256": "7c75b386eb4ffb62373230e09e38dd3198860a17dba13a94480bae95c0e173f9",
+      "bytes": 5667413
     },
     "Preguntas_y_Respuestas.pdf": {
       "sha256": "258a651525263c7b410e9922821a6e982a2d58829b9c3803cc8178853fa79732",
       "bytes": 64645
     },
     "Presentacion_Examen_Final.pptx": {
-      "sha256": "081c6686b7f69ad2f1eafbfca5b41c630bcc2c1e0412640418816cab15ffae5e",
-      "bytes": 88309
+      "sha256": "8d8bc554041af3e2447e02fc76f8a2a1f0c0feb2c88983427479abe4149a167c",
+      "bytes": 88951
     },
     "README.md": {
-      "sha256": "a30b24b07ffdc8046d9e388092e17ceb794c038cbed2a3c5fb1b9be04a256bdb",
-      "bytes": 6928
+      "sha256": "f9a756319a4ce7bf99ee871ebdba308fb5fd3a649f90908935cb98914fb77518",
+      "bytes": 7948
     }
   },
   "repositorio_archivos": {
@@ -102,13 +106,17 @@
       "sha256": "dda6d18a4accc5952e55f2f4ea854a335ded23dae340ffb9e4ae33f56efefdf1",
       "bytes": 445
     },
+    "bi/Guia_EFBI2025.md": {
+      "sha256": "71e074f9778ef953ac9b0ef35243930a3baf964831034057f0604ebb5e46b4cb",
+      "bytes": 6981
+    },
     "bi/powerbi/inventario_visual.json": {
-      "sha256": "a719bcc3d1cdecd2497ee2aa4d2a3976add83d86948404127da007c06f121c2a",
-      "bytes": 2028
+      "sha256": "ea90b9781c3da30ee070a7f42584fdf9f63c8da83eab5590c8ad5ce121fa253e",
+      "bytes": 2927
     },
     "bi/powerbi/README.md": {
-      "sha256": "83e5e6dbf130ddf13daa5683c7c14fe73057ef9ed402fa8d8543df3617c4252c",
-      "bytes": 700
+      "sha256": "971096f2a683ac3244340497e2f947950983da5c66e2c2118e324f84e10a8979",
+      "bytes": 941
     },
     "bi/powerbi/Report/definition/pages/55a2575c7db81dfa4127/page.json": {
       "sha256": "6946a2afe6d9fe2ddcd898234477ba1e8484bb252389c9718ee239ad2115e48a",
@@ -138,9 +146,25 @@
       "sha256": "57311bdc6ab1fc34c15fafc40d40e0725eb63380b531a0e7cf4e9c2bc18ddc1d",
       "bytes": 6894
     },
+    "bi/powerbi/Report/definition/pages/efbi2025conciliacion/page.json": {
+      "sha256": "4ecb7b24a5e985269bdad85f505eb282695595a129cbf9fc889807ebf62ea31b",
+      "bytes": 260
+    },
+    "bi/powerbi/Report/definition/pages/efbi2025conciliacion/visuals/efbi2025octubre2025/visual.json": {
+      "sha256": "c9adaaf24c3bf5c22bf40963e2fe8c33bcc7229be89579a1ed21af71ca4e0e1d",
+      "bytes": 5070
+    },
+    "bi/powerbi/Report/definition/pages/efbi2025conciliacion/visuals/efbi2025octubre2026/visual.json": {
+      "sha256": "9718f73c1dc5df9d52bb74f06dbbda1cd4a3726079c175f4fd736a6d447ba9cd",
+      "bytes": 5070
+    },
+    "bi/powerbi/Report/definition/pages/efbi2025conciliacion/visuals/efbi2025totalventas/visual.json": {
+      "sha256": "f986dad97ebd61611e79f2b21845c1a714c4d4dd4ac58c538286d5139990c8d1",
+      "bytes": 2271
+    },
     "bi/powerbi/Report/definition/pages/pages.json": {
-      "sha256": "eace2474b5c159c901e6f940d0483576451fb8b813256aa5722880f7cea30cd2",
-      "bytes": 255
+      "sha256": "ff7331c7137aa8e258349fe99d2aeddb2b9e44f5e16c31aef6aba96d70dd54c2",
+      "bytes": 274
     },
     "bi/powerbi/Report/definition/report.json": {
       "sha256": "8cff6d6a870a7252a8e3a3abbbcd5345c6eec03336d44e91cebcf95a0773a0f1",
@@ -155,8 +179,8 @@
       "bytes": 99785
     },
     "bi/README.md": {
-      "sha256": "d60798ed33ff916b15641aa025dc7ce27ab5a4ed97f1c83931ee2f4fd6f5c326",
-      "bytes": 7820
+      "sha256": "aa816854c9e17b3947ae20c029e589a37a785c1f9e21971486bcda0fe246f0d7",
+      "bytes": 9171
     },
     "bi/ssas/Comparar_KPI.mdx": {
       "sha256": "e0b7550b80c1ec3071103abde0232a7edbebd9971ff62a285157f38fe201baab",
@@ -167,8 +191,8 @@
       "bytes": 1727
     },
     "bi/ssas/Cubo_Farmacia.dwproj": {
-      "sha256": "70c0f956f4cba9b1a6cb570b6a24945a507e850397f6e872a4c07ad7613c947f",
-      "bytes": 5682
+      "sha256": "8e9695e41b1978bb84d49401e47d92c4cb69312caa1a969c37f8f0184aaa84a5",
+      "bytes": 5822
     },
     "bi/ssas/Dim Cliente.dim": {
       "sha256": "3443f1515261ed3a6233b240f4b78b4c685507cfc2330b92b5e6377acc17bae3",
@@ -207,8 +231,8 @@
       "bytes": 71717
     },
     "bi/ssas/DM Farmacia.ds": {
-      "sha256": "1034be2fccbf091f152eb28bd8e252968b36dc172b19fdeba338f57b53007f17",
-      "bytes": 1868
+      "sha256": "2b93efb3f6150c6c70508c6e104dba807a350a8024656658f0422999e92c9a88",
+      "bytes": 1837
     },
     "bi/ssas/DM Farmacia.dsv": {
       "sha256": "cbe358ddb064a5934a6293dc99015c03f46ba6694e684e00760d7393cba810c2",
@@ -231,8 +255,8 @@
       "bytes": 11449
     },
     "bi/ssas/README.md": {
-      "sha256": "da9e7117d7e12a27f6ce4488035dd3352556bb37f2e4dcda1187326ffd3855e9",
-      "bytes": 683
+      "sha256": "7b8bf5793eb0103e6ae3af14b3d5726ef137a36b0380e9ec511775948a82adbf",
+      "bytes": 823
     },
     "bi/ssis/eltdelafarmacia.database": {
       "sha256": "f20a90e7baf19d6602206cdff862d1caaacbf35d4f7a9f5b2dd78eab5024280c",
@@ -243,16 +267,16 @@
       "bytes": 23885
     },
     "bi/ssis/Package.dtsx": {
-      "sha256": "e513de08e162cf4452784fedb0ff6a427db4728a76c2b5dfc349bb68e8236fbb",
-      "bytes": 298310
+      "sha256": "4e8b411555b0cf9604cf80b7bd004e43d837441472feb1e71d795be92b84fc7d",
+      "bytes": 300727
     },
     "bi/ssis/Project.params": {
       "sha256": "692cfe52f8860ed782519adb953b3d25586435051c7baa06d637a73e22040fe9",
       "bytes": 103
     },
     "bi/ssis/README.md": {
-      "sha256": "057d38fc7bdbcabc9210a445ab4d88c0782226862d9f758649f8966ff6970905",
-      "bytes": 684
+      "sha256": "46bcc3891aadaad9086d43ca168eae8ae29c1f3fae251e8d899ac5b232c419c4",
+      "bytes": 575
     },
     "datasets/README.md": {
       "sha256": "7de4fd3ced41df6fae5d53a168501f2efd1b76dfccb1a6aa131ffebb8488f591",
@@ -263,24 +287,24 @@
       "bytes": 8281
     },
     "docs/Checklist_Cumplimiento.md": {
-      "sha256": "05d77a9a159bace88c0666231c2386878750a853f660adfe8f6d3dd1d0f206ae",
-      "bytes": 2069
+      "sha256": "6cc481d49efbc5a19f75ea377488a3cb6b71b47689b17ccede6566a692c4de43",
+      "bytes": 3420
     },
     "docs/Informe_Medicion_RE6_Farmacia.docx": {
-      "sha256": "1dae8fa5bddb1c15d390e37bf08c21fe188bf1e88cad4778fd725677ce612940",
-      "bytes": 37108
+      "sha256": "a4d52cf709606671d07d0974e503b733eaacf0f4c7c1ab0168880e8754c87350",
+      "bytes": 37687
     },
     "docs/Informe_Medicion_RE6_Farmacia.pdf": {
-      "sha256": "1b23081570936ff5998e7a71f02648e68c4f951becb2f4c431132b54cb94622c",
-      "bytes": 298773
+      "sha256": "07170c6edbd3b5810bd35bf241d8baa14decfbb0fc10ad9694b3e16f4dcfa56b",
+      "bytes": 367475
     },
     "docs/Informe_Proyecto_Final_Farmacia.docx": {
-      "sha256": "0f7d19b54f09069163300774415cfd064062fba52abcec4da61a5d132ed7ac08",
-      "bytes": 9246257
+      "sha256": "f5424b49250a02fd56f61b8993a51f69ecac0957ed59fabeb5a36d93afac5851",
+      "bytes": 7255666
     },
     "docs/Informe_Proyecto_Final_Farmacia.pdf": {
-      "sha256": "8853b690436052e93a7f39445e44e4fd3ce42037f9fff897db9ae968ae45cd42",
-      "bytes": 10074304
+      "sha256": "1015c82c69f9a73b95c4828add470bf5821e169e80d0ebac31789ff8bd428c64",
+      "bytes": 5898081
     },
     "evidencias/auditoria/Auditoria_Entrega.md": {
       "sha256": "7d640de746e850cadddb072f9c350d12733c742227f05a9fd228a07ef5acb6ed",
@@ -325,6 +349,86 @@
     "evidencias/auditoria/validacion_tecnica_pre_bi.json": {
       "sha256": "b535aadb355d5758133ccf43150d1c1c8c77b975a3dca67ba8ce4b6b519c3f0c",
       "bytes": 1664
+    },
+    "evidencias/bi/cierre_v3/conciliacion_sql_ssas.csv": {
+      "sha256": "20205a9e372518a87279c913667fb8575e951b593273adb642792ddd897b6552",
+      "bytes": 233
+    },
+    "evidencias/bi/cierre_v3/conciliacion_tres_capas.csv": {
+      "sha256": "8e73e54c07af4ebc3f0eaba09d05a089ac50c278fa91a65bd40de1a5b83b2270",
+      "bytes": 223
+    },
+    "evidencias/bi/cierre_v3/hechos_efbi.csv": {
+      "sha256": "ce19f1a239ff545f6471a43e49fd496621fdf110f7ae25490ed285bab3617c71",
+      "bytes": 93
+    },
+    "evidencias/bi/cierre_v3/powerbi_live.jpg": {
+      "sha256": "554788466c2ab03e2c16a9b82689ed698065cb9211c0af30f8beea6fe8a0d656",
+      "bytes": 125340
+    },
+    "evidencias/bi/cierre_v3/powerbi_observado.json": {
+      "sha256": "7918c045f63ed901e7b741f4476ba2b69f99500c736d43d11234b581118669ee",
+      "bytes": 391
+    },
+    "evidencias/bi/cierre_v3/referencia_localdb.csv": {
+      "sha256": "211f48ee962f62f70bc5690259f621afaa44466f8299b52a14dc833453f81156",
+      "bytes": 87
+    },
+    "evidencias/bi/cierre_v3/restauracion_efbi.json": {
+      "sha256": "75ed96594dca9252e8f112a2696f3f3abb190168d865f51c40cc4f414d5ab106",
+      "bytes": 1058
+    },
+    "evidencias/bi/cierre_v3/resumen_runtime.json": {
+      "sha256": "ac8606e8330228d55f2ededc7fee563c42a6c69a448e68a799cfbec177de1d41",
+      "bytes": 1811
+    },
+    "evidencias/bi/cierre_v3/servicios_sql.json": {
+      "sha256": "ef448792e436b67ab5b509c18d8c741d4ff2fdbb9031d8f1ad094819b5ce9d53",
+      "bytes": 294
+    },
+    "evidencias/bi/cierre_v3/ssas_procesado.json": {
+      "sha256": "d7e8553ac0297fad10c9678c2cbd3c3f4bd93ca303131f3122877782dc4eaf62",
+      "bytes": 257
+    },
+    "evidencias/bi/cierre_v3/ssas_proceso.log": {
+      "sha256": "cf413a185c809018c386885c9e4a13e7f650a35fd49170de9cdda1e459a5b17e",
+      "bytes": 39
+    },
+    "evidencias/bi/cierre_v3/ssis_dt_exec_1.log": {
+      "sha256": "a7d2f8cd99ae6698d97bc93bdb13f91dd3466ddab3de60f83b289a292ef5a4c8",
+      "bytes": 225
+    },
+    "evidencias/bi/cierre_v3/ssis_dt_exec_2.log": {
+      "sha256": "dcc02f38949aa9909f735af792679ca73d097838702a20729d9e367d73c48c5f",
+      "bytes": 226
+    },
+    "evidencias/bi/cierre_v3/ssis_ejecucion_1.json": {
+      "sha256": "294008d8f482e94c8435996d9d6082cc77242a6d54d82923e2be225da71514dc",
+      "bytes": 179
+    },
+    "evidencias/bi/cierre_v3/ssis_ejecucion_2.json": {
+      "sha256": "2d80d8c3c5005c936820eb2d5303d612841415cfdf531710e05b6c32b54ea601",
+      "bytes": 179
+    },
+    "evidencias/bi/cierre_v3/ssis_ventas_1.csv": {
+      "sha256": "80c49269dc01e1b6e1568fa630932f589e2319ec5415f977e2537b623970c469",
+      "bytes": 62
+    },
+    "evidencias/bi/cierre_v3/ssis_ventas_2.csv": {
+      "sha256": "80c49269dc01e1b6e1568fa630932f589e2319ec5415f977e2537b623970c469",
+      "bytes": 62
+    },
+    "evidencias/bi/cierre_v3/ventas_2025.mdx": {
+      "sha256": "0a6666c1a9260755b22487a585792d8fbb8c9d02d0a70094c82eb82e1981a624",
+      "bytes": 175
+    },
+    "evidencias/bi/cierre_v3/ventas_2026.mdx": {
+      "sha256": "ae82f4a0597f4bfb7138aec11c5cc9787c3f734244cb52e715f43643c16ec65c",
+      "bytes": 175
+    },
+    "evidencias/bi/cierre_v3/ventas_Total.mdx": {
+      "sha256": "8a6b76686d7634f882890477fae178de3c256490ff942b00937dc28a856890db",
+      "bytes": 73
     },
     "evidencias/bi/conciliacion_post_etl.csv": {
       "sha256": "a309c2e77f41641aa0246b9e7d84a502570bfe11f27313eb4ce6fcbda6d156a5",
@@ -555,8 +659,8 @@
       "bytes": 3053
     },
     "evidencias/MANIFIESTO_SHA256.json": {
-      "sha256": "e6468b525d12b1f5bb180d3731aa148d0e6bfb30b134ba58e1889e1e27ac7e18",
-      "bytes": 9639
+      "sha256": "007a6ae2fdf982b4e6486fdf93591432484942664e6fc43a30753396559cd26a",
+      "bytes": 11779
     },
     "evidencias/README.md": {
       "sha256": "bcfb476fb96ebb594d9c90ef8902a1dea578d89faa8951a18b345b817e02c3d6",
@@ -663,24 +767,36 @@
       "bytes": 507909
     },
     "presentacion/Guion_Sustentacion.pdf": {
-      "sha256": "4a91458917ac83198e20ceb34d556cea5725a79b4e1ad16056b35ad4637a8fab",
-      "bytes": 62814
+      "sha256": "e59e99af70f6e3250e178bd238b12e95f1d9fc5d8e6887b6087435150fbe5a2f",
+      "bytes": 62153
     },
     "presentacion/Preguntas_y_Respuestas.pdf": {
       "sha256": "258a651525263c7b410e9922821a6e982a2d58829b9c3803cc8178853fa79732",
       "bytes": 64645
     },
     "presentacion/Presentacion_Examen_Final.pptx": {
-      "sha256": "081c6686b7f69ad2f1eafbfca5b41c630bcc2c1e0412640418816cab15ffae5e",
-      "bytes": 88309
+      "sha256": "868488dcef5d393e23a94d462f063356468d7f24f6b3d1ed0dc75ea003062be5",
+      "bytes": 88805
     },
     "README.md": {
-      "sha256": "a30b24b07ffdc8046d9e388092e17ceb794c038cbed2a3c5fb1b9be04a256bdb",
-      "bytes": 6928
+      "sha256": "f9a756319a4ce7bf99ee871ebdba308fb5fd3a649f90908935cb98914fb77518",
+      "bytes": 7948
     },
     "requirements.txt": {
       "sha256": "2ce356bfb1980855044d12170ada27618d43835124691dbca3fc09efbcb22e30",
       "bytes": 150
+    },
+    "scripts/__pycache__/verificar_resultados.cpython-312.pyc": {
+      "sha256": "263f51576cf12dcf135c669bea6f29abfb97a8b3d8e7f141de35cf12ecb430a5",
+      "bytes": 11434
+    },
+    "scripts/Conciliar-SSAS.ps1": {
+      "sha256": "d573e4a548d9670044975d01d93a7658247fb5addc76c6dbd4e8d7f8d1bc8f54",
+      "bytes": 4023
+    },
+    "scripts/Ejecutar-SSIS.ps1": {
+      "sha256": "49903340577cc304b8c55e33b8901687dddf8d4a64038026ba3c4818124d31c2",
+      "bytes": 3156
     },
     "scripts/ejecutar_etl_bi.ps1": {
       "sha256": "bc5e1ab33a6937d130a4307337f70e06689c8b0fc2c63e087a76f0759e3b80d2",
@@ -689,6 +805,18 @@
     "scripts/ejecutar_notebook.py": {
       "sha256": "3038b3926d2ee96891e5da5467a91a9bc2488d9241c521e41e0ff4bd0dc02da8",
       "bytes": 2936
+    },
+    "scripts/Instalar-EFBI2025.ps1": {
+      "sha256": "80144f009e8344a6aca3159c60c3dc59d6217e2c64a63517690f18d1f0f0a3db",
+      "bytes": 2868
+    },
+    "scripts/Procesar-SSAS.ps1": {
+      "sha256": "be3b6c3bd9ef194a0fde56b7abf590a89680ff6af1674a725bce5fbef13b4c93",
+      "bytes": 4607
+    },
+    "scripts/Restaurar-EFBI2025.ps1": {
+      "sha256": "c616134ea4f3b3622caa777288bd680f296af0b2164b8211385e2643cb285558",
+      "bytes": 5763
     },
     "scripts/restaurar_bi_localdb.ps1": {
       "sha256": "b0b5502f00ad6b672fc8d4c380371b9c21b852a8a63c2d2c4c09f9542fec2efa",
@@ -731,7 +859,7 @@
       "bytes": 1209
     },
     "VERSION": {
-      "sha256": "054f1b2a582d50bf540ae9c4522af616e94b6b6d6a8797c3855e27314a0c4192",
+      "sha256": "47447c8305c416def45fdeaa3061c3905b203a0215e3825420a07c0bac1f800e",
       "bytes": 20
     }
   },
@@ -798,10 +926,16 @@
   "visibilidad_remota": "private",
   "commit_original_local_sha": "5427dddeb086533172217d56d283443b16923a07",
   "referencia_saneada": "refs/tags/ef-2026.2-g7-bi-v2",
-  "estado": "Actualización BI con restauración, conciliación y carga SQL programada. SSIS nativo y cotejo OLAP pendientes.",
+  "estado": "Versión BI con evidencia agregada. La carpeta local conserva las identificaciones académicas para la entrega.",
   "referencia_big_data": {
     "etiqueta": "ef-2026.2-g7-v1",
     "commit_sha": "3fe503c17f9e480e634aea486fb272e110b6bc5e",
     "corrida": "20261203T224659357822Z"
-  }
+  },
+  "versiones_anteriores": [
+    "ef-2026.2-g7-v1",
+    "ef-2026.2-g7-bi-v2"
+  ],
+  "fecha_actualizacion_bi_lima": "2026-12-03T23:44:57-05:00",
+  "evidencia_cierre_bi": "evidencias/bi/cierre_v3/resumen_runtime.json"
 }

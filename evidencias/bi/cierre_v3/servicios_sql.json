@@ -1,0 +1,18 @@
+[
+    {
+        "Name":  "MsDtsServer170",
+        "Status":  4
+    },
+    {
+        "Name":  "MSOLAP$EFBI2025",
+        "Status":  4
+    },
+    {
+        "Name":  "MSSQL$EFBI2025",
+        "Status":  4
+    },
+    {
+        "Name":  "SQLBrowser",
+        "Status":  4
+    }
+]

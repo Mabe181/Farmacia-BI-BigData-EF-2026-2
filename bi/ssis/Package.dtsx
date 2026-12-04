@@ -4,12 +4,12 @@
   <DTS:ConnectionManagers>
     <DTS:ConnectionManager DTS:refId="Package.ConnectionManagers[localhost.DM_Farmacia]" DTS:CreationName="OLEDB" DTS:DTSID="{B9024420-7CE5-48C2-85BC-3CE466239C06}" DTS:ObjectName="localhost.DM_Farmacia">
       <DTS:ObjectData>
-        <DTS:ConnectionManager DTS:ConnectRetryCount="1" DTS:ConnectRetryInterval="5" DTS:ConnectionString="Data Source=(localdb)\FarmaciaEF2025;Initial Catalog=Farmacia_EF_SSIS;Provider=MSOLEDBSQL.1;Integrated Security=SSPI;Trust Server Certificate=True;"/>
+        <DTS:ConnectionManager DTS:ConnectRetryCount="1" DTS:ConnectRetryInterval="5" DTS:ConnectionString="Data Source=lpc:.\EFBI2025;Initial Catalog=Farmacia_EF_SSIS;Provider=MSOLEDBSQL.1;Integrated Security=SSPI;Trust Server Certificate=True;"/>
       </DTS:ObjectData>
     </DTS:ConnectionManager>
     <DTS:ConnectionManager DTS:refId="Package.ConnectionManagers[localhost.Farmacia_DB]" DTS:CreationName="OLEDB" DTS:DTSID="{963C8184-1A98-4187-9262-4015FABCBB03}" DTS:ObjectName="localhost.Farmacia_DB">
       <DTS:ObjectData>
-        <DTS:ConnectionManager DTS:ConnectRetryCount="1" DTS:ConnectRetryInterval="5" DTS:ConnectionString="Data Source=(localdb)\FarmaciaEF2025;Initial Catalog=Farmacia_DB;Provider=MSOLEDBSQL.1;Integrated Security=SSPI;Trust Server Certificate=True;"/>
+        <DTS:ConnectionManager DTS:ConnectRetryCount="1" DTS:ConnectRetryInterval="5" DTS:ConnectionString="Data Source=lpc:.\EFBI2025;Initial Catalog=Farmacia_DB;Provider=MSOLEDBSQL.1;Integrated Security=SSPI;Trust Server Certificate=True;"/>
       </DTS:ObjectData>
     </DTS:ConnectionManager>
   </DTS:ConnectionManagers>

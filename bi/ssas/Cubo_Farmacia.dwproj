@@ -85,7 +85,7 @@
           <ConfigurationSetting>
             <Id>DM Farmacia</Id>
             <Name>DM Farmacia</Name>
-            <Value xsi:type="xsd:string">Provider=MSOLEDBSQL.1;Data Source=localhost;Integrated Security=SSPI;Initial Catalog=DM_Farmacia</Value>
+            <Value xsi:type="xsd:string">Provider=MSOLEDBSQL.1;Data Source=lpc:.\EFBI2025;Integrated Security=SSPI;Initial Catalog=Farmacia_EF_SSIS;Trust Server Certificate=True</Value>
           </ConfigurationSetting>
         </ConnectionMappings>
         <ConnectionSecurityMappings>

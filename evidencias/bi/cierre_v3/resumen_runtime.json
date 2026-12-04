@@ -1,0 +1,13 @@
+{
+  "entorno": "SQL Server 2025 Enterprise Developer 17.0.1000.7 y SSAS 17.0.25.218 quedaron operativos en EFBI2025. VERIFYONLY y DBCC CHECKDB concluyeron sin errores reportados. El origen Farmacia_DB quedó en solo lectura y Farmacia_EF_SSIS se usó para las cargas del laboratorio.",
+  "ssis": "DTExec 17.0.1000.7 ejecutó dos veces el paquete nativo con código 0. Ambas corridas dejaron 8 709 líneas de ventas por S/ 160 796,96. Los procedimientos SQL complementarios cargaron 825 líneas de compra y 346 lotes con existencias positivas al 23 de octubre de 2026.",
+  "ssas": "El catálogo Cubo_Farmacia_EF se desplegó y quedó en estado Processed tras Process Full en modo multidimensional.",
+  "powerbi": "Power BI Desktop 2.160.1151.0 abrió el reporte en modo Live conectado a DM Farmacia. Las dos tablas de ventana usan los ocho valores ISO de Fecha de cada año, tal como SSAS expone ese atributo al reporte.",
+  "conciliacion": "SQL Server, SSAS y Power BI coincidieron al céntimo en los tres casos. El total general fue S/ 160 796,96. Del 1 al 8 de octubre se verificaron S/ 4 291,18 en 2025 y S/ 2 636,72 en 2026. La conciliación utilizó la misma medida de ventas y todas las sucursales.",
+  "ppt_entorno": "EFBI2025 operativo con SQL Server Developer, SSIS y SSAS multidimensional.",
+  "ppt_ssis": "Dos corridas SSIS con código 0 y 8 709 líneas de venta en ambas.",
+  "ppt_comparacion": "SQL, SSAS y Power BI Live coincidieron al céntimo en los tres filtros.",
+  "ppt_cierre": "Ventas conciliadas en SQL, SSAS y Power BI Live.",
+  "guion_ssis": "En la instancia Developer, dos corridas SSIS terminaron con código 0 y dejaron las mismas 8 709 líneas por S/ 160 796,96.",
+  "guion_cierre": "mostrar el cubo procesado y las tres coincidencias del reporte Live con SQL y SSAS"
+}

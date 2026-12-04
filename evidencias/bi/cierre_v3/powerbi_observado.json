@@ -1,0 +1,18 @@
+{
+  "estado": "Conexión dinámica: conectada",
+  "capturado_utc": "2026-12-04T04:36:46.988Z",
+  "lecturas": [
+    {
+      "filtro": "Total sin filtros",
+      "importe_soles": "160796.96"
+    },
+    {
+      "filtro": "Del 1 al 8 de octubre de 2025",
+      "importe_soles": "4291.18"
+    },
+    {
+      "filtro": "Del 1 al 8 de octubre de 2026",
+      "importe_soles": "2636.72"
+    }
+  ]
+}

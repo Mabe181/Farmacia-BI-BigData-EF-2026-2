@@ -1,9 +1,21 @@
 # Proyecto Farmacia / Examen Final UPN
 
 Grupo 7 · NRC 21432 · 2026-2 · Base de Datos Avanzadas y Big Data  
-Docente: Jorge Ricardo Pérez Vigil. Trujillo, Perú.  
-Versión actual **ef-2026.2-g7-bi-v2**. Base de Spark **ef-2026.2-g7-v1**. Rama main del [repositorio privado en GitHub](https://github.com/Mabe181/Farmacia-BI-BigData-EF-2026-2).  
-La etiqueta identifica el [commit saneado 3fe503c17f9e480e634aea486fb272e110b6bc5e](https://github.com/Mabe181/Farmacia-BI-BigData-EF-2026-2/commit/3fe503c17f9e480e634aea486fb272e110b6bc5e). Esta copia conserva los metadatos de autoría del cierre original. El repositorio original se conserva en local. El acceso al remoto requiere permisos de GitHub.
+Trujillo, Perú.
+
+Versión actual **ef-2026.2-g7-bi-v3**. Versiones previas **ef-2026.2-g7-bi-v2** y **ef-2026.2-g7-v1**.
+
+La rama `main` conserva el historial en el [repositorio privado](https://github.com/Mabe181/Farmacia-BI-BigData-EF-2026-2).
+
+## Verificación BI del 3 de diciembre de 2026
+
+- SQL Server 2025 Enterprise Developer 17.0.1000.7 y SSAS 17.0.25.218 quedaron operativos en EFBI2025. VERIFYONLY y DBCC CHECKDB concluyeron sin errores reportados. El origen Farmacia_DB quedó en solo lectura y Farmacia_EF_SSIS se usó para las cargas del laboratorio.
+- DTExec 17.0.1000.7 ejecutó dos veces el paquete nativo con código 0. Ambas corridas dejaron 8 709 líneas de ventas por S/ 160 796,96. Los procedimientos SQL complementarios cargaron 825 líneas de compra y 346 lotes con existencias positivas al 23 de octubre de 2026.
+- El catálogo Cubo_Farmacia_EF se desplegó y quedó en estado Processed tras Process Full en modo multidimensional.
+- Power BI Desktop 2.160.1151.0 abrió el reporte en modo Live conectado a DM Farmacia. Las dos tablas de ventana usan los ocho valores ISO de Fecha de cada año, tal como SSAS expone ese atributo al reporte.
+- SQL Server, SSAS y Power BI coincidieron al céntimo en los tres casos. El total general fue S/ 160 796,96. Del 1 al 8 de octubre se verificaron S/ 4 291,18 en 2025 y S/ 2 636,72 en 2026. La conciliación utilizó la misma medida de ventas y todas las sucursales.
+
+La evidencia de esta actualización está en [cierre BI v3](evidencias/bi/cierre_v3/). Consulte la [guía de EFBI2025](bi/Guia_EFBI2025.md) para repetir las pruebas.
 
 ## Arquitectura y alcance
 
