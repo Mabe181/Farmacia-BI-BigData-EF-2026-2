@@ -10,7 +10,6 @@
   "ef": 9,
   "cap4": 10,
   "exp": 10,
-  "bi_pend": 11,
   "cap5": 12,
   "tests": 12,
   "cap6": 13,
@@ -45,9 +44,12 @@
     48,
     66
   ],
-  "paginas_totales": 70,
+  "paginas_totales": 71,
   "bi_restauracion": 67,
   "bi_conciliacion": 68,
   "bi_automatizacion": 69,
-  "bi_kpi": 70
+  "bi_kpi": 70,
+  "bi_protocolo": 11,
+  "bi_cierre_v3": 71,
+  "re6_paginas": 5
 }

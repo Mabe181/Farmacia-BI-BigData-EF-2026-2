@@ -7,7 +7,7 @@ Versión actual **ef-2026.2-g7-bi-v3**. Versiones previas **ef-2026.2-g7-bi-v2**
 
 La rama `main` conserva el historial en el [repositorio privado](https://github.com/Mabe181/Farmacia-BI-BigData-EF-2026-2).
 
-## Verificación BI del 3 de diciembre de 2026
+## Cierre funcional BI v3
 
 - SQL Server 2025 Enterprise Developer 17.0.1000.7 y SSAS 17.0.25.218 quedaron operativos en EFBI2025. VERIFYONLY y DBCC CHECKDB concluyeron sin errores reportados. El origen Farmacia_DB quedó en solo lectura y Farmacia_EF_SSIS se usó para las cargas del laboratorio.
 - DTExec 17.0.1000.7 ejecutó dos veces el paquete nativo con código 0. Ambas corridas dejaron 8 709 líneas de ventas por S/ 160 796,96. Los procedimientos SQL complementarios cargaron 825 líneas de compra y 346 lotes con existencias positivas al 23 de octubre de 2026.
@@ -21,7 +21,7 @@ La evidencia de esta actualización está en [cierre BI v3](evidencias/bi/cierre
 
 - **BI del proyecto:** SQL Server operacional → SSIS y procedimientos SQL → Data Mart → SSAS multidimensional → Power BI Live. El informe preserva las 22 diapositivas y 19 páginas de T2. El grupo señala que no entregó informe en el parcial.
 - **Big Data reproducido:** ZIP oficiales del INEI → CSV de Salud 2022–2024 → Spark local (tipado, filtros, catálogo por broadcast, agregados SQL/RDD) → Parquet por año y reportes agregados. Cada corrida conserva métricas, configuraciones, planes y huellas.
-- **BI recuperado:** SQL Server 2025 LocalDB restauró las bases. Dos tareas programadas ejecutaron el procedimiento SQL e igualaron recuentos, importes y huellas. DTExec 16 validó SSIS, pero el runtime bloqueó su ejecución por edición. Queda pendiente el cotejo SSAS–Power BI. No se obtuvo aceptación docente ni evidencia de aportes individuales.
+- **Verificación BI:** la v3 acredita la ejecución nativa de SSIS, el procesamiento de SSAS y el cotejo de ventas con Power BI Live. La aceptación de usuarios y los aportes individuales requieren acreditación por separado.
 
 ## Instalación y ejecución
 
@@ -55,11 +55,11 @@ Cada corrida escribe en trabajo_local/resultados_farmacia/<ID UTC>/. El ejecutor
 
 La corrida recibida registró 0,2875 s en DF-P2. Se conservan sus métricas por separado. Tres repeticiones y el entorno local limitan las inferencias de rendimiento. La replicación compara carga en una máquina. Las cifras ENAHO son descriptivas, nominales y condicionadas a la población del indicador. Carecen de estimación de incertidumbre bajo el diseño complejo.
 
-## Resultados BI
+## Antecedente BI v2 y alcance de la conciliación
 
 - El respaldo del Data Mart concilió 8 709 líneas completadas y S/ 160 796,96 en ventas. Compras e inventario estaban vacíos en el respaldo.
 - La copia de prueba, tras dos cargas programadas del procedimiento SQL, concilió también 825 líneas de compra y 346 lotes. Los tres hechos registraron cero diferencias por clave.
-- SQL calculó S/ 4 291,18 y S/ 2 636,72 para el 1 al 8 de octubre de 2025 y 2026. SSAS y Power BI quedaron pendientes de cotejo. La comparación de años completos carece de cobertura equivalente.
+- En v2, DTExec 16 validó el paquete y la edición disponible bloqueó su ejecución. En esa fase, SQL aportó la referencia y faltaban el cubo procesado y Power BI Desktop. En v3 se completó el cotejo del total y de las dos ventanas equivalentes del 1 al 8 de octubre. Los años completos tienen coberturas distintas.
 - El DDL se ejecutó sobre dos bases vacías y recreó 13 tablas de origen y 12 de Data Mart, además de restricciones y módulos. La restauración y las pruebas se explican en [bi/README.md](bi/README.md).
 - [evidencias/bi/](evidencias/bi/) contiene conciliaciones, programación, pruebas, KPI y el diagnóstico de SSIS. Los backups, archivos binarios de ejecución y conexiones personales permanecen locales.
 

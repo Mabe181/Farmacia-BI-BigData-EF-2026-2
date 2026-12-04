@@ -28,8 +28,8 @@
     "graficos": 7
   },
   "agregados_y_correlaciones_conciliados": true,
-  "informe_paginas": 70,
-  "re6_paginas": 4,
+  "informe_paginas": 71,
+  "re6_paginas": 5,
   "anexos_t2_paginas": 41,
   "presentacion": {
     "diapositivas": 16,
@@ -40,12 +40,13 @@
   "local": true,
   "bi_ejecutado": true,
   "bi_etl_sql_programado": true,
-  "bi_ssis_ejecucion_exitosa": false,
-  "bi_ssas_powerbi_ejecutado": false,
+  "bi_ssis_ejecucion_exitosa": true,
+  "bi_ssas_powerbi_ejecutado": true,
   "archivos_big_data_conservados": {
     "notebook": 1,
     "spark": 32,
     "historia_spark": 24
   },
-  "bi_evidencia": "bi/resultados_bi.json"
+  "bi_evidencia": "bi/cierre_v3/conciliacion_tres_capas.csv",
+  "bi_antecedente_v2": "bi/resultados_bi.json"
 }

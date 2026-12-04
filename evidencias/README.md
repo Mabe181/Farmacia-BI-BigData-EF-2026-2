@@ -6,7 +6,7 @@ referencia_recibida conserva los resultados del ZIP original, incluidos su LEEME
 
 auditoria conserva la comparación, el mapa físico del PDF actual y las salidas técnicas de dos intentos fallidos y la corrida completa. Se reemplazaron rutas de trabajo en logs y planes para la distribución. El notebook ejecutado contiene la corrida nueva y sus salidas.
 
-Los CSV de fuente y Parquet por persona se reconstruyen con las fuentes y el notebook. Los insumos BI y sus pruebas quedan pendientes.
+Los CSV de fuente y Parquet por persona se reconstruyen con las fuentes y el notebook. El [cierre BI v3](bi/cierre_v3/) incluye restauración, dos ejecuciones SSIS, procesamiento SSAS, captura Live y conciliación de las tres capas. Los archivos v2 conservan los diagnósticos previos.
 
 ## Adición BI · archivo de trabajo y verificación
 

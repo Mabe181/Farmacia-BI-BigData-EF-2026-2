@@ -1,10 +1,12 @@
-# Solución BI y guía de cierre
+# Guía histórica de la fase BI v2
+
+Este documento registra la fase v2. La ejecución nativa, el cubo procesado y el cotejo Live se acreditan en [cierre v3](cierre_v3/). La guía vigente está en [EFBI2025](../../bi/Guia_EFBI2025.md).
 
 La evidencia se obtuvo de los respaldos y proyectos del ZIP T2 recuperado. Los archivos originales, las bases por persona y el PBIX con conexión histórica quedan en local.
 
 ## Resultados del laboratorio
 
-| Escenario | Resultado comprobado | Pendiente |
+| Escenario | Resultado comprobado en v2 | Limitación registrada en v2 |
 | --- | --- | --- |
 | BI-EXP-01, conciliación | 8 709 líneas completadas y S/ 160 796,96 de ventas en origen y respaldo DM. En el respaldo, compras e inventario estaban vacíos. La copia ETL conciliaba después 825 líneas de compra y 346 lotes con stock positivo, además de las ventas. Cero diferencias por clave en los tres hechos de la copia. | Validación de la operación con usuarios. |
 | BI-EXP-02, automatización | El Programador de tareas ejecutó dos veces dbo.usp_ETL_Cargar_Todo sobre la copia, con salida 0 y las mismas huellas por hecho. Se usó el corte del 23 de octubre de 2026. | DTExec 16 validó el paquete, pero al ejecutarlo se encontró el error 0xC000F427 de edición de SSIS. DTExec 17 del entorno tampoco cargó las tareas Execute SQL. |
