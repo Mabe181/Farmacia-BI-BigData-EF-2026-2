@@ -73,28 +73,28 @@
       "bytes": 62608
     },
     "Informe_Medicion_RE6_Farmacia.docx": {
-      "sha256": "1d952a374f7186f457f0ecfe30dfaa7bf5a585ac57ebe7cd3804a1724608b530",
-      "bytes": 37593
+      "sha256": "d30d648563ff694cef2f1d2b76ae528ebe8f145fbac0d8b09a126a5650487d3b",
+      "bytes": 37693
     },
     "Informe_Medicion_RE6_Farmacia.pdf": {
-      "sha256": "3dce383fa436a0322a82ffd15a851dd3855bfae63a91cadce9bae18bf25f63d7",
-      "bytes": 303154
+      "sha256": "0aae57993ba8dc0ce8318adf9811d2f4ec97b3cc542ef9e23d4f8d60f19c4d51",
+      "bytes": 470772
     },
     "Informe_Proyecto_Final_Farmacia.docx": {
-      "sha256": "a21b6411eb9987e010f2c3a40b04f329ec35ca78c5f9d831c0726476191e5717",
-      "bytes": 7312740
+      "sha256": "3fc341e61d3e937f4e8d8520bc85b0c6728407b2372817ac9c346adb107224cd",
+      "bytes": 7312809
     },
     "Informe_Proyecto_Final_Farmacia.pdf": {
-      "sha256": "875cabaf13d2cf4aedd738caa2dc33ae93dfc3ce2058a123778179ec4aa73c25",
-      "bytes": 5849728
+      "sha256": "b7ea4f182bad0b2abb602b46b4b08d5fd8781a641863002051db67c4648f6350",
+      "bytes": 6019301
     },
     "Preguntas_y_Respuestas.pdf": {
       "sha256": "592b926255c778b9369d4a6280cebf0599200552cde056d54554506d83506c14",
       "bytes": 64586
     },
     "Presentacion_Examen_Final.pptx": {
-      "sha256": "691275adcc32035cfe9aafd18dca5b1ba84faf50cf7b2f7326ee3b4cd21e3566",
-      "bytes": 88856
+      "sha256": "767246b6058c6ca9c93211f2d1ce4738e760067bddf78924645676c8112ad3c7",
+      "bytes": 88957
     },
     "README.md": {
       "sha256": "ae28f7984424bbef6c43e763f437e4cc7c806915a4279dee641a2967cf118315",
@@ -299,20 +299,20 @@
       "bytes": 3452
     },
     "docs/Informe_Medicion_RE6_Farmacia.docx": {
-      "sha256": "1d952a374f7186f457f0ecfe30dfaa7bf5a585ac57ebe7cd3804a1724608b530",
-      "bytes": 37593
+      "sha256": "d30d648563ff694cef2f1d2b76ae528ebe8f145fbac0d8b09a126a5650487d3b",
+      "bytes": 37693
     },
     "docs/Informe_Medicion_RE6_Farmacia.pdf": {
-      "sha256": "3dce383fa436a0322a82ffd15a851dd3855bfae63a91cadce9bae18bf25f63d7",
-      "bytes": 303154
+      "sha256": "0aae57993ba8dc0ce8318adf9811d2f4ec97b3cc542ef9e23d4f8d60f19c4d51",
+      "bytes": 470772
     },
     "docs/Informe_Proyecto_Final_Farmacia.docx": {
-      "sha256": "a21b6411eb9987e010f2c3a40b04f329ec35ca78c5f9d831c0726476191e5717",
-      "bytes": 7312740
+      "sha256": "3fc341e61d3e937f4e8d8520bc85b0c6728407b2372817ac9c346adb107224cd",
+      "bytes": 7312809
     },
     "docs/Informe_Proyecto_Final_Farmacia.pdf": {
-      "sha256": "875cabaf13d2cf4aedd738caa2dc33ae93dfc3ce2058a123778179ec4aa73c25",
-      "bytes": 5849728
+      "sha256": "b7ea4f182bad0b2abb602b46b4b08d5fd8781a641863002051db67c4648f6350",
+      "bytes": 6019301
     },
     "evidencias/MANIFIESTO_SHA256.json": {
       "sha256": "0228d0720a157bef54b0001eeab84525d8763a983e5036e87f73a76783c84130",
@@ -783,8 +783,8 @@
       "bytes": 64586
     },
     "presentacion/Presentacion_Examen_Final.pptx": {
-      "sha256": "691275adcc32035cfe9aafd18dca5b1ba84faf50cf7b2f7326ee3b4cd21e3566",
-      "bytes": 88856
+      "sha256": "767246b6058c6ca9c93211f2d1ce4738e760067bddf78924645676c8112ad3c7",
+      "bytes": 88957
     },
     "requirements.txt": {
       "sha256": "2ce356bfb1980855044d12170ada27618d43835124691dbca3fc09efbcb22e30",
@@ -871,7 +871,6 @@
     "ef": 9,
     "cap4": 10,
     "exp": 10,
-    "bi_pend": 11,
     "cap5": 12,
     "tests": 12,
     "cap6": 13,
@@ -906,17 +905,22 @@
       48,
       66
     ],
-    "paginas_totales": 70,
+    "paginas_totales": 71,
     "bi_restauracion": 67,
     "bi_conciliacion": 68,
     "bi_automatizacion": 69,
-    "bi_kpi": 70
+    "bi_kpi": 70,
+    "bi_cierre_v3": 71,
+    "bi_protocolo": 11
   },
   "bi_experimental": {
-    "restauracion": "verificada y ejecutada; copias aisladas",
-    "conciliacion": "tres hechos en copia ETL",
-    "automatizacion": "dos ejecuciones programadas SQL; SSIS no completó carga",
-    "kpi": "referencia SQL; SSAS y Power BI sin ejecución"
+    "restauracion": "Copias verificadas y restauradas en EFBI2025. El origen quedó en solo lectura.",
+    "conciliacion": "Ventas, compras e inventario conciliados en la copia ETL.",
+    "automatizacion": "Dos ejecuciones nativas de SSIS con DTExec 17 y código 0. Ambas dejaron 8 709 líneas de ventas por S/ 160 796,96.",
+    "ssas": "Cubo_Farmacia_EF procesado en modo multidimensional.",
+    "power_bi": "Power BI Desktop conectado en vivo al cubo DM Farmacia.",
+    "kpi": "SQL Server, SSAS y Power BI Live coincidieron al céntimo en el total de ventas y en ambas ventanas del 1 al 8 de octubre.",
+    "evidencia": "evidencias/bi/cierre_v3/conciliacion_tres_capas.csv"
   },
   "alcance_huellas": "Se excluyen el propio manifiesto, .git y cachés de Python.",
   "visibilidad_remota": "private",
