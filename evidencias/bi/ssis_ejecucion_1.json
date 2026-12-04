@@ -1,0 +1,8 @@
+{
+  "corrida": 1,
+  "motor": "DTExec 16.0.1000.6",
+  "inicio_utc": "2026-12-03T23:48:23.2456243Z",
+  "fin_utc": "2026-12-03T23:48:24.1953977Z",
+  "codigo_salida": 1,
+  "destino": "Farmacia_EF_SSIS"
+}

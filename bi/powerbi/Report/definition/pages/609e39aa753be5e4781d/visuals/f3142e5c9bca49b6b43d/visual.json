@@ -1,0 +1,248 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "f3142e5c9bca49b6b43d",
+  "position": {
+    "x": 656,
+    "y": 298,
+    "z": 2001,
+    "height": 446,
+    "width": 472,
+    "tabOrder": 2001
+  },
+  "visual": {
+    "visualType": "lineStackedColumnComboChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "HierarchyLevel": {
+                  "Expression": {
+                    "Hierarchy": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Dim Tiempo"
+                        }
+                      },
+                      "Hierarchy": "Jerarquía"
+                    }
+                  },
+                  "Level": "Año"
+                }
+              },
+              "queryRef": "Dim Tiempo.Jerarquía.Año",
+              "nativeQueryRef": "Jerarquía Año",
+              "active": true
+            },
+            {
+              "field": {
+                "HierarchyLevel": {
+                  "Expression": {
+                    "Hierarchy": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Dim Tiempo"
+                        }
+                      },
+                      "Hierarchy": "Jerarquía"
+                    }
+                  },
+                  "Level": "Trimestre"
+                }
+              },
+              "queryRef": "Dim Tiempo.Jerarquía.Trimestre",
+              "nativeQueryRef": "Jerarquía Trimestre",
+              "active": false
+            },
+            {
+              "field": {
+                "HierarchyLevel": {
+                  "Expression": {
+                    "Hierarchy": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Dim Tiempo"
+                        }
+                      },
+                      "Hierarchy": "Jerarquía"
+                    }
+                  },
+                  "Level": "Mes"
+                }
+              },
+              "queryRef": "Dim Tiempo.Jerarquía.Mes",
+              "nativeQueryRef": "Jerarquía Mes",
+              "active": false
+            },
+            {
+              "field": {
+                "HierarchyLevel": {
+                  "Expression": {
+                    "Hierarchy": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Dim Tiempo"
+                        }
+                      },
+                      "Hierarchy": "Jerarquía"
+                    }
+                  },
+                  "Level": "Fecha"
+                }
+              },
+              "queryRef": "Dim Tiempo.Jerarquía.Fecha",
+              "nativeQueryRef": "Jerarquía Fecha",
+              "active": false
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact Ventas (Measures)"
+                    }
+                  },
+                  "Property": "Importe - Fact Ventas"
+                }
+              },
+              "queryRef": "Fact Ventas (Measures).Importe - Fact Ventas",
+              "nativeQueryRef": "Importe - Fact Ventas"
+            }
+          ]
+        },
+        "Y2": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Measures"
+                    }
+                  },
+                  "Property": "Crecimiento_YToY"
+                }
+              },
+              "queryRef": "Measures.Crecimiento_YToY",
+              "nativeQueryRef": "Crecimiento_YToY"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "174843a19f772a3828ae",
+        "field": {
+          "HierarchyLevel": {
+            "Expression": {
+              "Hierarchy": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Dim Tiempo"
+                  }
+                },
+                "Hierarchy": "Jerarquía"
+              }
+            },
+            "Level": "Año"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "50c3acbd1b4ef54b08e3",
+        "field": {
+          "HierarchyLevel": {
+            "Expression": {
+              "Hierarchy": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Dim Tiempo"
+                  }
+                },
+                "Hierarchy": "Jerarquía"
+              }
+            },
+            "Level": "Trimestre"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "a43186f2b3708b967666",
+        "field": {
+          "HierarchyLevel": {
+            "Expression": {
+              "Hierarchy": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Dim Tiempo"
+                  }
+                },
+                "Hierarchy": "Jerarquía"
+              }
+            },
+            "Level": "Mes"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "928a243cf7912c6005dd",
+        "field": {
+          "HierarchyLevel": {
+            "Expression": {
+              "Hierarchy": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Dim Tiempo"
+                  }
+                },
+                "Hierarchy": "Jerarquía"
+              }
+            },
+            "Level": "Fecha"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "b82aa26d70e6eb5c158d",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Fact Ventas (Measures)"
+              }
+            },
+            "Property": "Importe - Fact Ventas"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "993bc85d0d8cd09b604d",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Measures"
+              }
+            },
+            "Property": "Crecimiento_YToY"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

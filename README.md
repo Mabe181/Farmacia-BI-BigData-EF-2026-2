@@ -2,14 +2,14 @@
 
 Grupo 7 · NRC 21432 · 2026-2 · Base de Datos Avanzadas y Big Data  
 Docente: Jorge Ricardo Pérez Vigil. Trujillo, Perú.  
-Versión de entrega **ef-2026.2-g7-v1**. Rama main del [repositorio privado en GitHub](https://github.com/Mabe181/Farmacia-BI-BigData-EF-2026-2).  
+Versión actual **ef-2026.2-g7-bi-v2**. Base de Spark **ef-2026.2-g7-v1**. Rama main del [repositorio privado en GitHub](https://github.com/Mabe181/Farmacia-BI-BigData-EF-2026-2).  
 La etiqueta identifica el [commit saneado 3fe503c17f9e480e634aea486fb272e110b6bc5e](https://github.com/Mabe181/Farmacia-BI-BigData-EF-2026-2/commit/3fe503c17f9e480e634aea486fb272e110b6bc5e). Esta copia conserva los metadatos de autoría del cierre original. El repositorio original se conserva en local. El acceso al remoto requiere permisos de GitHub.
 
 ## Arquitectura y alcance
 
-- **BI histórico:** SQL Server operacional → SSIS → Data Mart → SSAS multidimensional → Power BI Live. El informe preserva las 22 diapositivas y 19 páginas de T2. El grupo señala que no entregó informe en el parcial.
+- **BI del proyecto:** SQL Server operacional → SSIS y procedimientos SQL → Data Mart → SSAS multidimensional → Power BI Live. El informe preserva las 22 diapositivas y 19 páginas de T2. El grupo señala que no entregó informe en el parcial.
 - **Big Data reproducido:** ZIP oficiales del INEI → CSV de Salud 2022–2024 → Spark local (tipado, filtros, catálogo por broadcast, agregados SQL/RDD) → Parquet por año y reportes agregados. Cada corrida conserva métricas, configuraciones, planes y huellas.
-- **BI pendiente:** faltan respaldos y proyectos fuente de SQL Server, SSIS, SSAS y Power BI. La guía de recuperación incluye la automatización y los experimentos faltantes. No se obtuvo aceptación docente ni evidencia de aportes individuales.
+- **BI recuperado:** SQL Server 2025 LocalDB restauró las bases. Dos tareas programadas ejecutaron el procedimiento SQL e igualaron recuentos, importes y huellas. DTExec 16 validó SSIS, pero el runtime bloqueó su ejecución por edición. Queda pendiente el cotejo SSAS–Power BI. No se obtuvo aceptación docente ni evidencia de aportes individuales.
 
 ## Instalación y ejecución
 
@@ -43,12 +43,20 @@ Cada corrida escribe en trabajo_local/resultados_farmacia/<ID UTC>/. El ejecutor
 
 La corrida recibida registró 0,2875 s en DF-P2. Se conservan sus métricas por separado. Tres repeticiones y el entorno local limitan las inferencias de rendimiento. La replicación compara carga en una máquina. Las cifras ENAHO son descriptivas, nominales y condicionadas a la población del indicador. Carecen de estimación de incertidumbre bajo el diseño complejo.
 
+## Resultados BI
+
+- El respaldo del Data Mart concilió 8 709 líneas completadas y S/ 160 796,96 en ventas. Compras e inventario estaban vacíos en el respaldo.
+- La copia de prueba, tras dos cargas programadas del procedimiento SQL, concilió también 825 líneas de compra y 346 lotes. Los tres hechos registraron cero diferencias por clave.
+- SQL calculó S/ 4 291,18 y S/ 2 636,72 para el 1 al 8 de octubre de 2025 y 2026. SSAS y Power BI quedaron pendientes de cotejo. La comparación de años completos carece de cobertura equivalente.
+- El DDL se ejecutó sobre dos bases vacías y recreó 13 tablas de origen y 12 de Data Mart, además de restricciones y módulos. La restauración y las pruebas se explican en [bi/README.md](bi/README.md).
+- [evidencias/bi/](evidencias/bi/) contiene conciliaciones, programación, pruebas, KPI y el diagnóstico de SSIS. Los backups, archivos binarios de ejecución y conexiones personales permanecen locales.
+
 ## Carpetas
 
 - docs/ contiene el informe, RE6, checklist y auditoría.
 - notebooks/ guarda el notebook ejecutado y su código editable.
 - sql/ contiene una consulta Spark SQL y un guion de validación para SQL Server.
-- bi/ documenta artefactos faltantes y el protocolo de cierre.
+- bi/ incluye fuentes saneadas de SSIS y SSAS, la definición visual Power BI y el cierre reproducible.
 - datasets/ identifica fuentes y huellas. Los microdatos se descargan directamente del INEI.
 - evidencias/ contiene tablas, gráficos, logs, huellas y corridas separadas.
 - scripts/ contiene el ejecutor y el cotejo técnico.

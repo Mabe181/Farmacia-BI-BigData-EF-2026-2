@@ -1,0 +1,153 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine" dwd:design-time-name="c4ab518c-068b-47e6-bdda-ef49f8c0b488">
+  <ID>Fact Inventario Lotes</ID>
+  <Name>Fact Inventario Lotes</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="7eae46ba-06f5-4ac4-b004-934115209bec">
+    <DataSourceViewID>DM Farmacia</DataSourceViewID>
+  </Source>
+  <ErrorConfiguration dwd:design-time-name="4a87f932-7004-478b-b1d6-2989335cd6fd">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <Attributes>
+    <Attribute dwd:design-time-name="2385ce3d-2b83-4499-9aad-77992c170481">
+      <ID>Tiempo Key</ID>
+      <Name>Tiempo Key</Name>
+      <Usage>Key</Usage>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="bbb31505-9aa2-488c-ba7b-cefa0330a54c">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="04360485-d46d-48d7-adb6-581cfe52fff1">
+            <TableID>dbo_FactInventarioLotes</TableID>
+            <ColumnID>tiempo_key</ColumnID>
+          </Source>
+        </KeyColumn>
+        <KeyColumn dwd:design-time-name="0f64dc32-6eba-47aa-b1c8-1d4314126620">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="19b5c83f-9d3a-4174-ba9f-9231c4afaa1b">
+            <TableID>dbo_FactInventarioLotes</TableID>
+            <ColumnID>lote_id</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <NameColumn dwd:design-time-name="59a625f7-8696-4486-8bce-a965f17dc631">
+        <DataType>WChar</DataType>
+        <Source xsi:type="ColumnBinding" dwd:design-time-name="a0067555-e77a-4020-bf87-d9af422dc969">
+          <TableID>dbo_FactInventarioLotes</TableID>
+          <ColumnID>tiempo_key</ColumnID>
+        </Source>
+      </NameColumn>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="94d70751-00be-43ad-a8e2-ee0528107e90">
+          <AttributeID>Sucursal Key</AttributeID>
+          <Name>Sucursal Key</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="dfc17edd-ad02-4888-85c0-9aed2975b75f">
+          <AttributeID>Fact Inventario Lotes - Tiempo Key</AttributeID>
+          <Name>Fact Inventario Lotes - Tiempo Key</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="bfe78d2d-8be3-4aa3-a426-8f347f5a54ec">
+          <AttributeID>Producto Key</AttributeID>
+          <Name>Producto Key</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="e8eb41b1-c05d-4151-b841-9cd4dc0d2627">
+      <ID>Sucursal Key</ID>
+      <Name>Sucursal Key</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="52ba0073-bf5b-4463-b251-eba3c0419397">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="2d3b996a-daf1-49fb-ad14-534086f43a0b">
+            <TableID>dbo_FactInventarioLotes</TableID>
+            <ColumnID>sucursal_key</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="70f9acbe-2e59-4d2b-b129-af615e2e384a">
+      <ID>Fact Inventario Lotes - Tiempo Key</ID>
+      <Name>Fact Inventario Lotes - Tiempo Key</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="730bb46c-6912-40fb-8d7d-35235b4766d8">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="4c5449a1-2d8b-4576-ab03-069908071eab">
+            <TableID>dbo_FactInventarioLotes</TableID>
+            <ColumnID>tiempo_key</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="f63e5199-62ec-4d5c-b746-c494656de890">
+      <ID>Producto Key</ID>
+      <Name>Producto Key</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="b292fc57-7de6-409e-a8c4-5008b46e2ce3">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="50b36142-d70e-4a53-9201-387d6468455c">
+            <TableID>dbo_FactInventarioLotes</TableID>
+            <ColumnID>producto_key</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>

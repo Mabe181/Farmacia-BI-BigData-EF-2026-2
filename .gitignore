@@ -25,3 +25,17 @@ spark-warehouse/
 .vscode/
 ~$*
 Thumbs.db
+
+# Entorno BI. Solo se versiona el paquete fuente revisado.
+!bi/ssis/Package.dtsx
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.rdl.data
+*.pbix
+*.ispac
+*.asdatabase
+*.pbit
+*.credentials

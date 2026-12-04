@@ -1,0 +1,89 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "906405570b7f5bc3ba15",
+  "position": {
+    "x": 10,
+    "y": 0,
+    "z": 0,
+    "height": 676,
+    "width": 844,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "map",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim Sucursal"
+                    }
+                  },
+                  "Property": "Ciudad"
+                }
+              },
+              "queryRef": "Dim Sucursal.Ciudad",
+              "nativeQueryRef": "Ciudad",
+              "active": true
+            }
+          ]
+        },
+        "Size": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact Ventas (Measures)"
+                    }
+                  },
+                  "Property": "Importe - Fact Ventas"
+                }
+              },
+              "queryRef": "Fact Ventas (Measures).Importe - Fact Ventas",
+              "nativeQueryRef": "Importe - Fact Ventas"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "1b89f428fe234db7388a",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Dim Sucursal"
+              }
+            },
+            "Property": "Ciudad"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "4cc94d947d5577e35712",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Fact Ventas (Measures)"
+              }
+            },
+            "Property": "Importe - Fact Ventas"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

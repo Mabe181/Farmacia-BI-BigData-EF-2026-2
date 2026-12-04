@@ -1,0 +1,4 @@
+﻿proceso,filas_origen,filas_dm,unidades_origen,unidades_dm,importe_origen_soles,importe_dm_soles,delta_importe_soles,claves_faltantes_dm,claves_extra_dm,claves_duplicadas_dm,claves_con_diferencia
+Compras,825,825,105263,105263,190288.94,190288.94,.00,0,0,0,0
+Inventario,346,346,38660,38660,79352.08,79352.08,.00,0,0,0,0
+Ventas,8709,8709,66603,66603,160796.96,160796.96,.00,0,0,0,0

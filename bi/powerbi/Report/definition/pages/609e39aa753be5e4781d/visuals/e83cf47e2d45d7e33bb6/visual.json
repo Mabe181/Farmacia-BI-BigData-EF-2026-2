@@ -1,0 +1,120 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "e83cf47e2d45d7e33bb6",
+  "position": {
+    "x": 10,
+    "y": 0,
+    "z": 0,
+    "height": 298,
+    "width": 554,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "kpi",
+    "query": {
+      "queryState": {
+        "Goal": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Measures"
+                    }
+                  },
+                  "Property": "Ventas_Anio_Anterior"
+                }
+              },
+              "queryRef": "Measures.Ventas_Anio_Anterior",
+              "nativeQueryRef": "Ventas_Anio_Anterior"
+            }
+          ]
+        },
+        "Indicator": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact Ventas (Measures)"
+                    }
+                  },
+                  "Property": "Importe - Fact Ventas"
+                }
+              },
+              "queryRef": "Fact Ventas (Measures).Importe - Fact Ventas",
+              "nativeQueryRef": "Importe - Fact Ventas"
+            }
+          ]
+        },
+        "TrendLine": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim Tiempo"
+                    }
+                  },
+                  "Property": "Año"
+                }
+              },
+              "queryRef": "Dim Tiempo.Año",
+              "nativeQueryRef": "Año"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "7e0bc059346ce9171188",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Dim Tiempo"
+              }
+            },
+            "Property": "Año"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "90262b64adeee170f415",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Fact Ventas (Measures)"
+              }
+            },
+            "Property": "Importe - Fact Ventas"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "67b838032422e877ddb7",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Measures"
+              }
+            },
+            "Property": "Ventas_Anio_Anterior"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

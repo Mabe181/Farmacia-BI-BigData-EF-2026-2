@@ -7,3 +7,7 @@ referencia_recibida conserva los resultados del ZIP original, incluidos su LEEME
 auditoria conserva la comparación, el mapa físico del PDF actual y las salidas técnicas de dos intentos fallidos y la corrida completa. Se reemplazaron rutas de trabajo en logs y planes para la distribución. El notebook ejecutado contiene la corrida nueva y sus salidas.
 
 Los CSV de fuente y Parquet por persona se reconstruyen con las fuentes y el notebook. Los insumos BI y sus pruebas quedan pendientes.
+
+## Adición BI · archivo de trabajo y verificación
+
+La carpeta bi/ contiene resultados agregados de SQL Server y del Programador de tareas, metadata de los respaldos, resultados DDL, diagnóstico de SSIS y referencia de indicadores para SSAS y Power BI. Los respaldos, la conexión personal del PBIX y los ficheros por persona se conservaron en local. El estado actual de las referencias de páginas está en auditoria/paginas_fisicas_final.json. Las salidas, CSV y gráficos de la corrida Spark son idénticos a la versión anterior.

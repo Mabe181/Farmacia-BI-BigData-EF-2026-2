@@ -28,7 +28,7 @@
     "graficos": 7
   },
   "agregados_y_correlaciones_conciliados": true,
-  "informe_paginas": 66,
+  "informe_paginas": 70,
   "re6_paginas": 4,
   "anexos_t2_paginas": 41,
   "presentacion": {
@@ -38,5 +38,14 @@
     "texto_editable": true
   },
   "local": true,
-  "bi_ejecutado": false
+  "bi_ejecutado": true,
+  "bi_etl_sql_programado": true,
+  "bi_ssis_ejecucion_exitosa": false,
+  "bi_ssas_powerbi_ejecutado": false,
+  "archivos_big_data_conservados": {
+    "notebook": 1,
+    "spark": 32,
+    "historia_spark": 24
+  },
+  "bi_evidencia": "bi/resultados_bi.json"
 }

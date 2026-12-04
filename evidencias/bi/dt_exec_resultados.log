@@ -1,0 +1,5 @@
+DTExec 17.0.9113.0, archivo y proyecto ISPAC: validación fallida, 0xC001F02A en Execute SQL Task, salida 1.
+DTExec 16.0.1000.6, archivo, /VALIDATE: DTSER_SUCCESS (0).
+DTExec 16.0.1000.6, ejecución en Farmacia_EF_SSIS: DTSER_FAILURE (1), 0xC000F427.
+Mensaje del runtime: To run a SSIS package outside of SQL Server Data Tools you must install Standard Edition (64-bit) of Integration Services or higher.
+Existen bitácoras originales de la prueba, conservadas localmente por contener rutas y metadatos del equipo.

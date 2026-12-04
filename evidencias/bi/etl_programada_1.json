@@ -1,0 +1,9 @@
+﻿{
+    "corrida":  "programada_1",
+    "corte":  "2026-10-23",
+    "inicio_utc":  "2026-12-03T23:46:09.8893535Z",
+    "ejecucion":  "Automatizacion SQL del procedimiento recuperado usp_ETL_Cargar_Todo",
+    "fin_utc":  "2026-12-03T23:46:10.4896705Z",
+    "segundos":  0.5463,
+    "codigo_salida":  0
+}

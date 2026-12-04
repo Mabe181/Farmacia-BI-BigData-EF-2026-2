@@ -1,0 +1,12 @@
+﻿proceso,filas,duracion_log_ms
+DimTiempo,0,0
+DimProducto,115,0
+DimCliente,476,0
+DimEmpleado,7,0
+DimSucursal,1,0
+DimProveedor,12,0
+DimMedico,16,0
+DimMetodoPago,0,0
+FactVentas,8709,0
+FactCompras,825,0
+FactInventarioLotes,346,0

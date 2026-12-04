@@ -1,0 +1,11 @@
+-- Ejecutar en SSAS multidimensional tras procesar Cubo_Farmacia.
+SELECT {
+ [Measures].[Importe - Fact Ventas],
+ [Measures].[Ventas_Anio_Anterior],
+ [Measures].[Crecimiento_YToY]
+} ON COLUMNS,
+NON EMPTY [Dim Tiempo].[Jerarquía].[Año].Members ON ROWS
+FROM [DM Farmacia];
+-- En SSAS multidimensional, ejecutar dos consultas con filtros equivalentes de la
+-- dimensión Tiempo (1 a 8 de octubre de 2025 y de 2026). Confirmar los nombres
+-- únicos de los miembros de Fecha con el navegador del cubo antes de sustituirlos.

@@ -45,5 +45,9 @@
     48,
     66
   ],
-  "paginas_totales": 66
+  "paginas_totales": 70,
+  "bi_restauracion": 67,
+  "bi_conciliacion": 68,
+  "bi_automatizacion": 69,
+  "bi_kpi": 70
 }

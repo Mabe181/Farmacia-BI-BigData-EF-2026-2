@@ -1,0 +1,82 @@
+{
+  "origen": "Farmacia_Powerbi.pbix",
+  "modelo_embebido": false,
+  "conexion": "Live a SSAS multidimensional",
+  "paginas": [
+    {
+      "pagina": "Página 1",
+      "visuales": [
+        {
+          "tipo": "kpi",
+          "roles": {
+            "Goal": [
+              "Measures.Ventas_Anio_Anterior"
+            ],
+            "Indicator": [
+              "Fact Ventas (Measures).Importe - Fact Ventas"
+            ],
+            "TrendLine": [
+              "Dim Tiempo.Año"
+            ]
+          }
+        },
+        {
+          "tipo": "pivotTable",
+          "roles": {
+            "Rows": [
+              "Dim Tiempo.Año"
+            ]
+          }
+        },
+        {
+          "tipo": "pivotTable",
+          "roles": {
+            "Rows": [
+              "Dim Producto.Categoria",
+              "Dim Producto.Nombre Comercial"
+            ],
+            "Values": [
+              "Fact Ventas (Measures).Importe - Fact Ventas",
+              "Measures.Ventas_Anio_Anterior",
+              "Measures.Crecimiento_YToY"
+            ]
+          }
+        },
+        {
+          "tipo": "lineStackedColumnComboChart",
+          "roles": {
+            "Category": [
+              "Dim Tiempo.Jerarquía.Año",
+              "Dim Tiempo.Jerarquía.Trimestre",
+              "Dim Tiempo.Jerarquía.Mes",
+              "Dim Tiempo.Jerarquía.Fecha"
+            ],
+            "Y": [
+              "Fact Ventas (Measures).Importe - Fact Ventas"
+            ],
+            "Y2": [
+              "Measures.Crecimiento_YToY"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "pagina": "Página 2",
+      "visuales": [
+        {
+          "tipo": "map",
+          "roles": {
+            "Category": [
+              "Dim Sucursal.Ciudad"
+            ],
+            "Size": [
+              "Fact Ventas (Measures).Importe - Fact Ventas"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "validacion_runtime": "Pendiente"
+}

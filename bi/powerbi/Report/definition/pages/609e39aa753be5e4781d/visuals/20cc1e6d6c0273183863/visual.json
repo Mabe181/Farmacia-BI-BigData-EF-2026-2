@@ -1,0 +1,174 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "20cc1e6d6c0273183863",
+  "position": {
+    "x": 0,
+    "y": 298,
+    "z": 2000,
+    "height": 446,
+    "width": 628,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim Producto"
+                    }
+                  },
+                  "Property": "Categoria"
+                }
+              },
+              "queryRef": "Dim Producto.Categoria",
+              "nativeQueryRef": "Categoria",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim Producto"
+                    }
+                  },
+                  "Property": "Nombre Comercial"
+                }
+              },
+              "queryRef": "Dim Producto.Nombre Comercial",
+              "nativeQueryRef": "Nombre Comercial",
+              "active": false
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact Ventas (Measures)"
+                    }
+                  },
+                  "Property": "Importe - Fact Ventas"
+                }
+              },
+              "queryRef": "Fact Ventas (Measures).Importe - Fact Ventas",
+              "nativeQueryRef": "Importe - Fact Ventas"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Measures"
+                    }
+                  },
+                  "Property": "Ventas_Anio_Anterior"
+                }
+              },
+              "queryRef": "Measures.Ventas_Anio_Anterior",
+              "nativeQueryRef": "Ventas_Anio_Anterior"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Measures"
+                    }
+                  },
+                  "Property": "Crecimiento_YToY"
+                }
+              },
+              "queryRef": "Measures.Crecimiento_YToY",
+              "nativeQueryRef": "Crecimiento_YToY"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "ef7a2530fe83175ca383",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Dim Producto"
+              }
+            },
+            "Property": "Categoria"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "af9e82558b48ff4db4da",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Fact Ventas (Measures)"
+              }
+            },
+            "Property": "Importe - Fact Ventas"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "4f3f0617d4aa0366cc3f",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Measures"
+              }
+            },
+            "Property": "Ventas_Anio_Anterior"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "ea5614994f85ef2c0030",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Dim Producto"
+              }
+            },
+            "Property": "Nombre Comercial"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "402b00b2c02f8982292a",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Measures"
+              }
+            },
+            "Property": "Crecimiento_YToY"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

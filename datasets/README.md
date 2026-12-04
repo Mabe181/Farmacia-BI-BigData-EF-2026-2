@@ -10,4 +10,4 @@ ENAHO, módulo 400 Salud, Encuesta Nacional de Hogares del INEI. Consulta y docu
 
 La descarga nueva verificó las tres huellas. El notebook procesa el CSV de Salud de cada ZIP y el catálogo del ZIP 2022. Los ZIP también contienen diccionarios y cuestionarios. fuentes.csv añade huellas de los CSV. El Parquet es derivado de trabajo con datos de persona y se genera localmente.
 
-Para BI se requiere una base autorizada de farmacia y sus proyectos. Use únicamente datos de prueba o resultados agregados y verificados antes de adjuntar evidencias.
+Los respaldos de BI se recuperaron y restauraron en SQL Server 2025 LocalDB. Quedan en local y fuera de Git. El repositorio publica el esquema, fuentes revisadas y resultados agregados.

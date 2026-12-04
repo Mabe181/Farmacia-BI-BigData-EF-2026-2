@@ -1,0 +1,270 @@
+{
+  "fuente_zip": {
+    "archivo": "T2_BDAyBD.zip",
+    "sha256": "7ad888fc6cc1bb4fc5f127bb922ace0ff5462fd7ac38dd126409215577e1249e",
+    "archivos_extraidos": 59
+  },
+  "motores": {
+    "sql_2022": {
+      "version": "16.0.1000.6",
+      "edicion": "Express",
+      "verifyonly": "rechazado 3169 (998 frente a 957)"
+    },
+    "sql_localdb": {
+      "version": "17.0.4025.3",
+      "bases_iniciales": 3,
+      "copia_ssis": true
+    },
+    "ssis": {
+      "dtexec_16": "validación conforme; ejecución rechazada por edición",
+      "dtexec_17": "Execute SQL Task no cargó"
+    },
+    "ssas": "Sin instancia multidimensional disponible",
+    "power_bi": "Desktop no detectado",
+    "herramientas": "SSMS 22.9.12120.119 y Visual Studio Community 2026 18.10.12120.281. No se detectaron extensiones SSIS y SSAS en las ubicaciones de Visual Studio inspeccionadas."
+  },
+  "bi_exp_01": {
+    "backup_datamart": [
+      {
+        "proceso": "Compras",
+        "filas_origen": "825",
+        "filas_dm": "0",
+        "unidades_origen": "105263",
+        "unidades_dm": "0",
+        "importe_origen_soles": "190288.94",
+        "importe_dm_soles": ".00",
+        "delta_importe_soles": "-190288.94",
+        "claves_faltantes_dm": "825",
+        "claves_extra_dm": "0",
+        "claves_duplicadas_dm": "0",
+        "claves_con_diferencia": "0"
+      },
+      {
+        "proceso": "Inventario",
+        "filas_origen": "346",
+        "filas_dm": "0",
+        "unidades_origen": "38660",
+        "unidades_dm": "0",
+        "importe_origen_soles": "79352.08",
+        "importe_dm_soles": ".00",
+        "delta_importe_soles": "-79352.08",
+        "claves_faltantes_dm": "346",
+        "claves_extra_dm": "0",
+        "claves_duplicadas_dm": "0",
+        "claves_con_diferencia": "0"
+      },
+      {
+        "proceso": "Ventas",
+        "filas_origen": "8709",
+        "filas_dm": "8709",
+        "unidades_origen": "66603",
+        "unidades_dm": "66603",
+        "importe_origen_soles": "160796.96",
+        "importe_dm_soles": "160796.96",
+        "delta_importe_soles": ".00",
+        "claves_faltantes_dm": "0",
+        "claves_extra_dm": "0",
+        "claves_duplicadas_dm": "0",
+        "claves_con_diferencia": "0"
+      }
+    ],
+    "copia_despues_etl": [
+      {
+        "proceso": "Compras",
+        "filas_origen": "825",
+        "filas_dm": "825",
+        "unidades_origen": "105263",
+        "unidades_dm": "105263",
+        "importe_origen_soles": "190288.94",
+        "importe_dm_soles": "190288.94",
+        "delta_importe_soles": ".00",
+        "claves_faltantes_dm": "0",
+        "claves_extra_dm": "0",
+        "claves_duplicadas_dm": "0",
+        "claves_con_diferencia": "0"
+      },
+      {
+        "proceso": "Inventario",
+        "filas_origen": "346",
+        "filas_dm": "346",
+        "unidades_origen": "38660",
+        "unidades_dm": "38660",
+        "importe_origen_soles": "79352.08",
+        "importe_dm_soles": "79352.08",
+        "delta_importe_soles": ".00",
+        "claves_faltantes_dm": "0",
+        "claves_extra_dm": "0",
+        "claves_duplicadas_dm": "0",
+        "claves_con_diferencia": "0"
+      },
+      {
+        "proceso": "Ventas",
+        "filas_origen": "8709",
+        "filas_dm": "8709",
+        "unidades_origen": "66603",
+        "unidades_dm": "66603",
+        "importe_origen_soles": "160796.96",
+        "importe_dm_soles": "160796.96",
+        "delta_importe_soles": ".00",
+        "claves_faltantes_dm": "0",
+        "claves_extra_dm": "0",
+        "claves_duplicadas_dm": "0",
+        "claves_con_diferencia": "0"
+      }
+    ],
+    "estados_venta": [
+      {
+        "estado_venta": "Anulada",
+        "lineas": "121",
+        "unidades": "1062",
+        "total_linea": "2177.82"
+      },
+      {
+        "estado_venta": "Completada",
+        "lineas": "8709",
+        "unidades": "66603",
+        "total_linea": "160796.96"
+      }
+    ],
+    "estados_compra": [
+      {
+        "estado_compra": "Recibida",
+        "lineas": "825",
+        "unidades": "105263",
+        "total_linea": "190288.94"
+      }
+    ]
+  },
+  "bi_exp_02": {
+    "modo": "Disparadores de Windows y procedimiento SQL original",
+    "corridas": [
+      {
+        "corrida": "programada_1",
+        "tipo": "Programador de tareas de Windows, disparador Once",
+        "programada_utc": "2026-12-03T23:46:08.6511697Z",
+        "ultima_ejecucion_utc": "2026-12-03T23:46:08.0000000Z",
+        "ultimo_resultado": 0,
+        "evidencia_generada": true
+      },
+      {
+        "corrida": "programada_2",
+        "tipo": "Programador de tareas de Windows, disparador Once",
+        "programada_utc": "2026-12-03T23:46:43.6511697Z",
+        "ultima_ejecucion_utc": "2026-12-03T23:46:43.0000000Z",
+        "ultimo_resultado": 0,
+        "evidencia_generada": true
+      }
+    ],
+    "resultados_iguales": true,
+    "hechos": [
+      {
+        "proceso": "Ventas",
+        "filas": "8709",
+        "unidades": "66603",
+        "importe": "160796.96",
+        "sha_negocio": "90480F3D875764CE9C59AF82D5CA71036D758FC903656FA408ED488B78BEE4B3"
+      },
+      {
+        "proceso": "Compras",
+        "filas": "825",
+        "unidades": "105263",
+        "importe": "190288.94",
+        "sha_negocio": "6E5C6CC3520D463A66A560587C1BD1A9F55BBBA21B17DD340A7B8CE8FB8D3791"
+      },
+      {
+        "proceso": "Inventario",
+        "filas": "346",
+        "unidades": "38660",
+        "importe": "79352.08",
+        "sha_negocio": "A8232421E9C515F77AD91637A0BD9FFFA50420592E34CB5FA2C9373783733AE1"
+      }
+    ],
+    "paquete_ssis_ejecutado_sin_exito": true
+  },
+  "bi_exp_03": {
+    "sql_periodos_observados": [
+      {
+        "anio": "2025",
+        "lineas": "2331",
+        "ventas_soles": "43284.74",
+        "utilidad_soles": "13428.72",
+        "ventas_anio_anterior_soles": "NULL",
+        "crecimiento_interanual": "NULL"
+      },
+      {
+        "anio": "2026",
+        "lineas": "6378",
+        "ventas_soles": "117512.22",
+        "utilidad_soles": "36431.38",
+        "ventas_anio_anterior_soles": "43284.74",
+        "crecimiento_interanual": "1.71486487"
+      }
+    ],
+    "cobertura": [
+      {
+        "anio": "2025",
+        "fecha_min": "2025-10-01",
+        "fecha_max": "2025-12-31",
+        "corte_equivalente": "2025-10-23",
+        "lineas_hasta_corte": "555",
+        "ventas_hasta_corte_soles": "10936.06",
+        "ventas_anterior_hasta_corte_soles": "NULL",
+        "crecimiento_hasta_corte": "NULL"
+      },
+      {
+        "anio": "2026",
+        "fecha_min": "2026-01-01",
+        "fecha_max": "2026-10-08",
+        "corte_equivalente": "2026-10-23",
+        "lineas_hasta_corte": "6378",
+        "ventas_hasta_corte_soles": "117512.22",
+        "ventas_anterior_hasta_corte_soles": "10936.06",
+        "crecimiento_hasta_corte": "9.74538911"
+      }
+    ],
+    "ventana_comun": [
+      {
+        "anio": "2025",
+        "desde": "2025-10-01",
+        "hasta": "2025-10-08",
+        "lineas": "203",
+        "ventas_soles": "4291.18",
+        "anterior_soles": "NULL",
+        "variacion_periodo": "NULL"
+      },
+      {
+        "anio": "2026",
+        "desde": "2026-10-01",
+        "hasta": "2026-10-08",
+        "lineas": "158",
+        "ventas_soles": "2636.72",
+        "anterior_soles": "4291.18",
+        "variacion_periodo": "-.38554896"
+      }
+    ],
+    "ssas": "pendiente",
+    "power_bi": "pendiente"
+  },
+  "ddl": [
+    {
+      "base": "Farmacia_EF_DDL_Origen_V2",
+      "tablas": "13",
+      "modulos": "3",
+      "fks": "21",
+      "checks": "27",
+      "tipos_tabla": "2"
+    },
+    {
+      "base": "Farmacia_EF_DDL_DM_V2",
+      "tablas": "12",
+      "modulos": "6",
+      "fks": "14",
+      "checks": "0",
+      "tipos_tabla": "0"
+    }
+  ],
+  "privacidad": {
+    "backups_publicados": false,
+    "filas_individuales_exportadas": false
+  }
+}

@@ -1,8 +1,8 @@
 {
-  "version": "ef-2026.2-g7-v1",
+  "version": "ef-2026.2-g7-bi-v2",
   "repositorio": "Repositorio_Farmacia_Publicacion",
   "rama": "main",
-  "etiqueta": "ef-2026.2-g7-v1",
+  "etiqueta": "ef-2026.2-g7-bi-v2",
   "remoto": "https://github.com/Mabe181/Farmacia-BI-BigData-EF-2026-2",
   "grupo": 7,
   "nrc": 21432,
@@ -45,110 +45,246 @@
     "PROMPT_CODEX.txt": {
       "sha256": "1450eaff6f442d9bc98b742033b3a017ea30668bcfb3e1f23f51a655fa8a1040",
       "bytes": 4681
+    },
+    "T2_BDAyBD.zip": {
+      "sha256": "7ad888fc6cc1bb4fc5f127bb922ace0ff5462fd7ac38dd126409215577e1249e",
+      "bytes": 7452547
     }
   },
   "entrega": {
     "Checklist_Cumplimiento.md": {
-      "sha256": "7f3fd5e9e7a3be9625d5dc476c540bc38a69ac34913fd3b33472eb0937232e0c",
-      "bytes": 1998
+      "sha256": "05d77a9a159bace88c0666231c2386878750a853f660adfe8f6d3dd1d0f206ae",
+      "bytes": 2069
     },
     "EF_Farmacia_ENAHO_Spark.ipynb": {
       "sha256": "606188c5ffcf282dd412744837b30a684b71b53815c8bc7c40a66256a98b7c98",
       "bytes": 507909
     },
     "Evidencias_EF_Farmacia.zip": {
-      "sha256": "e6faaad3cd9266b1ad317e32922e31d4d3d62df63c2570e7698943ac59e825e4",
-      "bytes": 749943
+      "sha256": "e1f372781f231966a025072fefff7344f7e5f7a3a801fb168e77cddefea3e440",
+      "bytes": 818247
     },
     "Guion_Sustentacion.pdf": {
-      "sha256": "48a55d6a23a08653a1e92b7f86d80182499c3506c3a43c3ed1f02260cdfe12f5",
-      "bytes": 62685
+      "sha256": "4a91458917ac83198e20ceb34d556cea5725a79b4e1ad16056b35ad4637a8fab",
+      "bytes": 62814
     },
     "Informe_Medicion_RE6_Farmacia.docx": {
-      "sha256": "dcfce33efb2fcea441fd8eac4fba0a5e4a9e42e2517e5239e10a63829e2d1214",
-      "bytes": 36724
+      "sha256": "1dae8fa5bddb1c15d390e37bf08c21fe188bf1e88cad4778fd725677ce612940",
+      "bytes": 37108
     },
     "Informe_Medicion_RE6_Farmacia.pdf": {
-      "sha256": "af04676826afc6227226ee98c3375840bb0a552410d9fc22cfb97bd81ed253be",
-      "bytes": 295966
+      "sha256": "1b23081570936ff5998e7a71f02648e68c4f951becb2f4c431132b54cb94622c",
+      "bytes": 298773
     },
     "Informe_Proyecto_Final_Farmacia.docx": {
-      "sha256": "559eb94680b2968abe206e5b9c8397a347b7b06fb3e18716fef7721541513c10",
-      "bytes": 9182741
+      "sha256": "0f7d19b54f09069163300774415cfd064062fba52abcec4da61a5d132ed7ac08",
+      "bytes": 9246257
     },
     "Informe_Proyecto_Final_Farmacia.pdf": {
-      "sha256": "11f1ed7f0b5a2e4e05a982620f28d7507cdd06d2867fb9842cf152c04b964033",
-      "bytes": 9964888
+      "sha256": "8853b690436052e93a7f39445e44e4fd3ce42037f9fff897db9ae968ae45cd42",
+      "bytes": 10074304
     },
     "Preguntas_y_Respuestas.pdf": {
-      "sha256": "818b5ea07d4529815ecf80d816e029cdbaec6e478396ff4bb5fc984450e979d3",
-      "bytes": 64600
+      "sha256": "258a651525263c7b410e9922821a6e982a2d58829b9c3803cc8178853fa79732",
+      "bytes": 64645
     },
     "Presentacion_Examen_Final.pptx": {
-      "sha256": "0e40dc05f0782641f87269a9074c4d5c274f953696a7a078cc14eb96fcb7a68c",
-      "bytes": 88079
+      "sha256": "081c6686b7f69ad2f1eafbfca5b41c630bcc2c1e0412640418816cab15ffae5e",
+      "bytes": 88309
     },
     "README.md": {
-      "sha256": "561a83efcceaf6868bcc16e51887e04542422e960d81fc8e79da3f71e7f65ee8",
-      "bytes": 5760
+      "sha256": "a30b24b07ffdc8046d9e388092e17ceb794c038cbed2a3c5fb1b9be04a256bdb",
+      "bytes": 6928
     }
   },
   "repositorio_archivos": {
     ".gitignore": {
-      "sha256": "f1b91ecf19d02c5a46d1bc5db43af6c2a90dca8fe4c058c16799ea889c68c40e",
-      "bytes": 268
+      "sha256": "dda6d18a4accc5952e55f2f4ea854a335ded23dae340ffb9e4ae33f56efefdf1",
+      "bytes": 445
     },
-    "README.md": {
-      "sha256": "561a83efcceaf6868bcc16e51887e04542422e960d81fc8e79da3f71e7f65ee8",
-      "bytes": 5760
+    "bi/powerbi/inventario_visual.json": {
+      "sha256": "a719bcc3d1cdecd2497ee2aa4d2a3976add83d86948404127da007c06f121c2a",
+      "bytes": 2028
     },
-    "VERSION": {
-      "sha256": "1653af51baec2f48140af49bee25f1e3c8be753ded38374a60ae6201ea387b1f",
-      "bytes": 17
+    "bi/powerbi/README.md": {
+      "sha256": "83e5e6dbf130ddf13daa5683c7c14fe73057ef9ed402fa8d8543df3617c4252c",
+      "bytes": 700
+    },
+    "bi/powerbi/Report/definition/pages/55a2575c7db81dfa4127/page.json": {
+      "sha256": "6946a2afe6d9fe2ddcd898234477ba1e8484bb252389c9718ee239ad2115e48a",
+      "bytes": 256
+    },
+    "bi/powerbi/Report/definition/pages/55a2575c7db81dfa4127/visuals/906405570b7f5bc3ba15/visual.json": {
+      "sha256": "c3f4e2758ce834e62a6fb72cf3d4d94e2b98b82cd6d01ffe861fa7918c0332c9",
+      "bytes": 2236
+    },
+    "bi/powerbi/Report/definition/pages/609e39aa753be5e4781d/page.json": {
+      "sha256": "2bfdd05709c3bd038ffe2b34283bb1be1d4408f85a2f64425477debccc34063f",
+      "bytes": 365
+    },
+    "bi/powerbi/Report/definition/pages/609e39aa753be5e4781d/visuals/20cc1e6d6c0273183863/visual.json": {
+      "sha256": "0559b0790043f7659191010fe431a35ef3267ad12c70dbe760a349bd0c010987",
+      "bytes": 4640
+    },
+    "bi/powerbi/Report/definition/pages/609e39aa753be5e4781d/visuals/937df76969dc3b5fbd9b/visual.json": {
+      "sha256": "b50f53c0cd66ca527e4d95c12b8a32ccec7502e5cbad0c8f12af99666fb9d76c",
+      "bytes": 1431
+    },
+    "bi/powerbi/Report/definition/pages/609e39aa753be5e4781d/visuals/e83cf47e2d45d7e33bb6/visual.json": {
+      "sha256": "1cc4ec9c716fd672d97db219a7fc3940f97cfd3ded41aa04d641eb283452bcc2",
+      "bytes": 3057
+    },
+    "bi/powerbi/Report/definition/pages/609e39aa753be5e4781d/visuals/f3142e5c9bca49b6b43d/visual.json": {
+      "sha256": "57311bdc6ab1fc34c15fafc40d40e0725eb63380b531a0e7cf4e9c2bc18ddc1d",
+      "bytes": 6894
+    },
+    "bi/powerbi/Report/definition/pages/pages.json": {
+      "sha256": "eace2474b5c159c901e6f940d0483576451fb8b813256aa5722880f7cea30cd2",
+      "bytes": 255
+    },
+    "bi/powerbi/Report/definition/report.json": {
+      "sha256": "8cff6d6a870a7252a8e3a3abbbcd5345c6eec03336d44e91cebcf95a0773a0f1",
+      "bytes": 1268
+    },
+    "bi/powerbi/Report/definition/version.json": {
+      "sha256": "79141fb0e4ed866953772344c3fc65ec1e5a10beac56fedbad151518396dccfb",
+      "bytes": 154
+    },
+    "bi/powerbi/Report/StaticResources/SharedResources/BaseThemes/Fluent2-CY26SU10.json": {
+      "sha256": "93b10674fc7f70713f2da043d4232edc85ad2d6cdf553f97f5a34380944da844",
+      "bytes": 99785
     },
     "bi/README.md": {
-      "sha256": "b706ca211760abe08fd62b24676450442719e1164157fd45ca663405bb04b91f",
-      "bytes": 2157
+      "sha256": "d60798ed33ff916b15641aa025dc7ce27ab5a4ed97f1c83931ee2f4fd6f5c326",
+      "bytes": 7820
+    },
+    "bi/ssas/Comparar_KPI.mdx": {
+      "sha256": "e0b7550b80c1ec3071103abde0232a7edbebd9971ff62a285157f38fe201baab",
+      "bytes": 530
+    },
+    "bi/ssas/Cubo_Farmacia.database": {
+      "sha256": "b0e3682ff29553c1e2f92ef89b8be9b55ce9add6fae37b6354ff93e53d781ac3",
+      "bytes": 1727
+    },
+    "bi/ssas/Cubo_Farmacia.dwproj": {
+      "sha256": "70c0f956f4cba9b1a6cb570b6a24945a507e850397f6e872a4c07ad7613c947f",
+      "bytes": 5682
+    },
+    "bi/ssas/Dim Cliente.dim": {
+      "sha256": "3443f1515261ed3a6233b240f4b78b4c685507cfc2330b92b5e6377acc17bae3",
+      "bytes": 11921
+    },
+    "bi/ssas/Dim Empleado.dim": {
+      "sha256": "74df7373d87943dfe269a417021c4a56aad52efd5d07f03b4ce3415ad38f06a0",
+      "bytes": 4222
+    },
+    "bi/ssas/Dim Medico.dim": {
+      "sha256": "187fc90bc7aa99453f3f8e6b3d79a26acc990eb6f90bf0f7716e15a37cf252d1",
+      "bytes": 4210
+    },
+    "bi/ssas/Dim Metodo Pago.dim": {
+      "sha256": "4e262b46ea3b91db187362c52df39d03ea454e8c76fecadee689ca8c00e1f91f",
+      "bytes": 4239
+    },
+    "bi/ssas/Dim Producto.dim": {
+      "sha256": "2cfaa7f8cf2ce04e628788d06d8ed41d4ba94c1e700d8d9b2ab3cf43ea1607df",
+      "bytes": 13035
+    },
+    "bi/ssas/Dim Proveedor.dim": {
+      "sha256": "c893405aa91f4d2508cfa01ba398db0b86a4fd6aa9b965d220a7bd8b21fe51dd",
+      "bytes": 4228
+    },
+    "bi/ssas/Dim Sucursal.dim": {
+      "sha256": "dbaa0f192bb1f797940fe0a43d099145012b4890046d8346728e85197fde05ae",
+      "bytes": 9837
+    },
+    "bi/ssas/Dim Tiempo.dim": {
+      "sha256": "1d0f6eddbd3ff8599b5d302de5fb35c3507adeda28f5088cacc160159cc2a473",
+      "bytes": 13626
+    },
+    "bi/ssas/DM Farmacia.cube": {
+      "sha256": "0ad751442b444a03dd4d632e901dcdf7ea87e113a487c7ec5c5dc3ba89f28207",
+      "bytes": 71717
+    },
+    "bi/ssas/DM Farmacia.ds": {
+      "sha256": "1034be2fccbf091f152eb28bd8e252968b36dc172b19fdeba338f57b53007f17",
+      "bytes": 1868
+    },
+    "bi/ssas/DM Farmacia.dsv": {
+      "sha256": "cbe358ddb064a5934a6293dc99015c03f46ba6694e684e00760d7393cba810c2",
+      "bytes": 71669
+    },
+    "bi/ssas/DM Farmacia.partitions": {
+      "sha256": "ca02a999f7ee35f7859b98c6e964030377d5f76eee77ce09ec9b67f6548d67d1",
+      "bytes": 4005
+    },
+    "bi/ssas/Fact Compras.dim": {
+      "sha256": "d1886fcb0a32174c2dd62c9608ffb4061b7482e7d94fbea330963f2dd5b83530",
+      "bytes": 8389
+    },
+    "bi/ssas/Fact Inventario Lotes.dim": {
+      "sha256": "3ce266156403758fedb515bfb49e71105b14762c74a9a19b51b7e813c85abcb0",
+      "bytes": 8173
+    },
+    "bi/ssas/Fact Ventas.dim": {
+      "sha256": "46d485cc72b7d16efbb51f89dea4055f1fbca45d6c5b7514dcf64c4f09b064d9",
+      "bytes": 11449
+    },
+    "bi/ssas/README.md": {
+      "sha256": "da9e7117d7e12a27f6ce4488035dd3352556bb37f2e4dcda1187326ffd3855e9",
+      "bytes": 683
+    },
+    "bi/ssis/eltdelafarmacia.database": {
+      "sha256": "f20a90e7baf19d6602206cdff862d1caaacbf35d4f7a9f5b2dd78eab5024280c",
+      "bytes": 1731
+    },
+    "bi/ssis/eltdelafarmacia.dtproj": {
+      "sha256": "a05e5a8eb89471134777f7708b8ea95399ce1e2d5760e2eeb4cafd95f5072ce9",
+      "bytes": 23885
+    },
+    "bi/ssis/Package.dtsx": {
+      "sha256": "e513de08e162cf4452784fedb0ff6a427db4728a76c2b5dfc349bb68e8236fbb",
+      "bytes": 298310
+    },
+    "bi/ssis/Project.params": {
+      "sha256": "692cfe52f8860ed782519adb953b3d25586435051c7baa06d637a73e22040fe9",
+      "bytes": 103
+    },
+    "bi/ssis/README.md": {
+      "sha256": "057d38fc7bdbcabc9210a445ab4d88c0782226862d9f758649f8966ff6970905",
+      "bytes": 684
     },
     "datasets/README.md": {
-      "sha256": "607416557c14a82cea3f533500de5b8f001e293df517731e0866bc7f2d192d7c",
-      "bytes": 1239
+      "sha256": "7de4fd3ced41df6fae5d53a168501f2efd1b76dfccb1a6aa131ffebb8488f591",
+      "bytes": 1269
     },
     "docs/Auditoria_Entrega.md": {
-      "sha256": "fc4c52ccf022d9d88f94e50e8f74747d8622ff3b2cd972ef9fca6912e743d1d1",
-      "bytes": 6731
+      "sha256": "7d640de746e850cadddb072f9c350d12733c742227f05a9fd228a07ef5acb6ed",
+      "bytes": 8281
     },
     "docs/Checklist_Cumplimiento.md": {
-      "sha256": "7f3fd5e9e7a3be9625d5dc476c540bc38a69ac34913fd3b33472eb0937232e0c",
-      "bytes": 1998
+      "sha256": "05d77a9a159bace88c0666231c2386878750a853f660adfe8f6d3dd1d0f206ae",
+      "bytes": 2069
     },
     "docs/Informe_Medicion_RE6_Farmacia.docx": {
-      "sha256": "dcfce33efb2fcea441fd8eac4fba0a5e4a9e42e2517e5239e10a63829e2d1214",
-      "bytes": 36724
+      "sha256": "1dae8fa5bddb1c15d390e37bf08c21fe188bf1e88cad4778fd725677ce612940",
+      "bytes": 37108
     },
     "docs/Informe_Medicion_RE6_Farmacia.pdf": {
-      "sha256": "af04676826afc6227226ee98c3375840bb0a552410d9fc22cfb97bd81ed253be",
-      "bytes": 295966
+      "sha256": "1b23081570936ff5998e7a71f02648e68c4f951becb2f4c431132b54cb94622c",
+      "bytes": 298773
     },
     "docs/Informe_Proyecto_Final_Farmacia.docx": {
-      "sha256": "559eb94680b2968abe206e5b9c8397a347b7b06fb3e18716fef7721541513c10",
-      "bytes": 9182741
+      "sha256": "0f7d19b54f09069163300774415cfd064062fba52abcec4da61a5d132ed7ac08",
+      "bytes": 9246257
     },
     "docs/Informe_Proyecto_Final_Farmacia.pdf": {
-      "sha256": "11f1ed7f0b5a2e4e05a982620f28d7507cdd06d2867fb9842cf152c04b964033",
-      "bytes": 9964888
-    },
-    "evidencias/MANIFIESTO_SHA256.json": {
-      "sha256": "d0d41c9756d72375d5b2d20349c06852bc2f603997a924f6740aab52c0c8dc9a",
-      "bytes": 7083
-    },
-    "evidencias/README.md": {
-      "sha256": "9b4478ae8f358b766075ec65b652779a33789bd883a8f67704b9c23725bdf32b",
-      "bytes": 920
+      "sha256": "8853b690436052e93a7f39445e44e4fd3ce42037f9fff897db9ae968ae45cd42",
+      "bytes": 10074304
     },
     "evidencias/auditoria/Auditoria_Entrega.md": {
-      "sha256": "fc4c52ccf022d9d88f94e50e8f74747d8622ff3b2cd972ef9fca6912e743d1d1",
-      "bytes": 6731
+      "sha256": "7d640de746e850cadddb072f9c350d12733c742227f05a9fd228a07ef5acb6ed",
+      "bytes": 8281
     },
     "evidencias/auditoria/comparacion_benchmarks.csv": {
       "sha256": "497d8351e81cc07f224be3329e5d410969fda49789271c73e917c5d86bce2c86",
@@ -171,8 +307,8 @@
       "bytes": 79468
     },
     "evidencias/auditoria/paginas_fisicas_final.json": {
-      "sha256": "d977a03753494d180af592f07e557f56f9712274d26fbba97248f487672a7686",
-      "bytes": 723
+      "sha256": "6cb6c785801d41c51edbb365015543de94cd54a6ead55c7504498d87252ff8bc",
+      "bytes": 822
     },
     "evidencias/auditoria/publicacion_github.json": {
       "sha256": "8ecc6aa61d3414ef786732056e55c2fd0df8a40f10a39c78d1100d4633121de1",
@@ -183,40 +319,112 @@
       "bytes": 967
     },
     "evidencias/auditoria/validacion_tecnica.json": {
+      "sha256": "8393007214c0df0b6b2fa3ca4f31ba1c01b6a5dac12496fb50eeab7d692c527b",
+      "bytes": 1927
+    },
+    "evidencias/auditoria/validacion_tecnica_pre_bi.json": {
       "sha256": "b535aadb355d5758133ccf43150d1c1c8c77b975a3dca67ba8ce4b6b519c3f0c",
       "bytes": 1664
     },
-    "evidencias/corrida_ef/F01_atipicos.png": {
-      "sha256": "3086b6864885bd6549ed5ca7e4b4ea539017f1f5dae718c9fa1db36082ee7472",
-      "bytes": 25936
+    "evidencias/bi/conciliacion_post_etl.csv": {
+      "sha256": "a309c2e77f41641aa0246b9e7d84a502570bfe11f27313eb4ce6fcbda6d156a5",
+      "bytes": 386
     },
-    "evidencias/corrida_ef/F02_tendencias.png": {
-      "sha256": "d29e2dda477209170a91e281ea10d6f63fe1761c4dd7c5d1ce97e2c838816caf",
-      "bytes": 72803
+    "evidencias/bi/conciliacion_respaldo.csv": {
+      "sha256": "cfd694aca9771adc6ba00c4ef7d6651e844b25e273f4c3f038f50457d46fc08a",
+      "bytes": 379
     },
-    "evidencias/corrida_ef/F03_departamentos.png": {
-      "sha256": "83f1fc9c6c3699e03e8e488ebbe08f36dd7a39630e322730924b64847299b65f",
-      "bytes": 48164
+    "evidencias/bi/ddl_datamart.csv": {
+      "sha256": "a2e3d8ef0540ceffa270d45fce9f7ea87f814ce4cb4c25449b0800e3005ea33a",
+      "bytes": 82
     },
-    "evidencias/corrida_ef/F04_meses.png": {
-      "sha256": "b59a529192616ff5dd5e7228f369bb77f53c0d3441814782e7535f0976203033",
-      "bytes": 95502
+    "evidencias/bi/ddl_origen.csv": {
+      "sha256": "e0bc384c5f5f2dabd9920977518918710bb7a67cc6cb3af9d4c74ddc2324fdc8",
+      "bytes": 87
     },
-    "evidencias/corrida_ef/F05_correlaciones.png": {
-      "sha256": "9daa38552f9d25e8d75872c01299344423aefdb68f066ed6e0f134c4cde0e277",
-      "bytes": 48526
+    "evidencias/bi/dt_exec_resultados.log": {
+      "sha256": "918a9b36603b610e7e69ce816bd812066810cdc5d0acfd2b08503ffb971ad834",
+      "bytes": 520
     },
-    "evidencias/corrida_ef/F06_rendimiento.png": {
-      "sha256": "c14b25b1d076f02b1dfa0fa80d71ed301372380cd8e0e0d29f72cc65a17e7140",
-      "bytes": 31269
+    "evidencias/bi/estados_compras.csv": {
+      "sha256": "1c9f2637dc1e9f37cd6366c7b64a519f5c6d4a2b9d6109a7ecf8dc8cc38f5b3d",
+      "bytes": 77
     },
-    "evidencias/corrida_ef/F07_escala.png": {
-      "sha256": "b138ce5f05e2d817bcec3efeb53b0cd41850dc808d48d99349f79aeb04751cd6",
-      "bytes": 53551
+    "evidencias/bi/estados_compras_post.csv": {
+      "sha256": "1c9f2637dc1e9f37cd6366c7b64a519f5c6d4a2b9d6109a7ecf8dc8cc38f5b3d",
+      "bytes": 77
     },
-    "evidencias/corrida_ef/MANIFIESTO_CORRIDA_SHA256.json": {
-      "sha256": "ca5d71ecefe82616f1fa4b23a62103b073962752907ed3e712cd8de60a1debd6",
-      "bytes": 2933
+    "evidencias/bi/estados_ventas.csv": {
+      "sha256": "8a2c4ebe10eaa4b7fd9d2aceb3558bffe3dcb59e47d0e005e77a881f80522f3d",
+      "bytes": 104
+    },
+    "evidencias/bi/estados_ventas_post.csv": {
+      "sha256": "8a2c4ebe10eaa4b7fd9d2aceb3558bffe3dcb59e47d0e005e77a881f80522f3d",
+      "bytes": 104
+    },
+    "evidencias/bi/etl_1_hechos.csv": {
+      "sha256": "8b850e503dafe450cefed68ec4d98690bf5af0c8ef470c38b29c7708bbda1b03",
+      "bytes": 332
+    },
+    "evidencias/bi/etl_1_procesos.csv": {
+      "sha256": "6449a5fd556142852018e6022bba80533bd6eebcf8716d3a584101628c095119",
+      "bytes": 239
+    },
+    "evidencias/bi/etl_2_hechos.csv": {
+      "sha256": "8b850e503dafe450cefed68ec4d98690bf5af0c8ef470c38b29c7708bbda1b03",
+      "bytes": 332
+    },
+    "evidencias/bi/etl_2_procesos.csv": {
+      "sha256": "6449a5fd556142852018e6022bba80533bd6eebcf8716d3a584101628c095119",
+      "bytes": 239
+    },
+    "evidencias/bi/etl_programada_1.json": {
+      "sha256": "25d21553af808bbbf22058e88f30e079e37119a2c61ac93561395957dfa3d32e",
+      "bytes": 313
+    },
+    "evidencias/bi/etl_programada_2.json": {
+      "sha256": "90f429ad3e836a2f842cd2544959f92480d54151df0bc9e7485586312fedf483",
+      "bytes": 312
+    },
+    "evidencias/bi/Guia_cierre_BI.md": {
+      "sha256": "d60798ed33ff916b15641aa025dc7ce27ab5a4ed97f1c83931ee2f4fd6f5c326",
+      "bytes": 7820
+    },
+    "evidencias/bi/kpi_anual_observado.csv": {
+      "sha256": "c326daafc7e9637b10c59562e16feb503477e20a3fa32ced5ca985f7cc5fa739",
+      "bytes": 183
+    },
+    "evidencias/bi/kpi_cobertura.csv": {
+      "sha256": "40a742d5b9a31997e9ed55dc16534e2440c0b6e724413997d5e42f6bee270e89",
+      "bytes": 285
+    },
+    "evidencias/bi/kpi_ventana_comun.csv": {
+      "sha256": "62844bd0842fbd782967d5cd0a3d169cee912996fe751b4f765e47e5f6bf1312",
+      "bytes": 183
+    },
+    "evidencias/bi/restauracion.json": {
+      "sha256": "c8a3a471d0f9e59d89abcd8baad0a72dcc586b8ffdf228b34be0bea72f2118fc",
+      "bytes": 1949
+    },
+    "evidencias/bi/restauracion_ssis.json": {
+      "sha256": "0c7f7aaeb2dc092a3eeb57faa1743dfa9ea45990cb4a7b170122bbadc98964bd",
+      "bytes": 964
+    },
+    "evidencias/bi/resultados_bi.json": {
+      "sha256": "d64478d59dcdf178d84ca4b4841eafe7bce97cb173d83fefaaca39311f0752d4",
+      "bytes": 8077
+    },
+    "evidencias/bi/scheduler.json": {
+      "sha256": "6f1772039e74726a5521010c222bd3a1054ed053909740287804f8fae8525bd6",
+      "bytes": 575
+    },
+    "evidencias/bi/ssis_ejecucion_1.json": {
+      "sha256": "4d47387b5337bd62a00bc2b7aa9f843d01436e1d32bd32312a5f3129a154a2c7",
+      "bytes": 208
+    },
+    "evidencias/bi/Vista_Conciliacion_BI.png": {
+      "sha256": "3a971fa2743098caf8ca3dd1415d2e7f8c80be1002d00ed7de87dde93b27ac0d",
+      "bytes": 57663
     },
     "evidencias/corrida_ef/anual.csv": {
       "sha256": "188ecb31bf837abe859ddee1554265888bb8ed8dfbb25f26d93db39db357fe02",
@@ -250,6 +458,34 @@
       "sha256": "5d707fa184b08722e445093881d3a6ba7d93deb316df15056a8dc9e9b92c694d",
       "bytes": 789
     },
+    "evidencias/corrida_ef/F01_atipicos.png": {
+      "sha256": "3086b6864885bd6549ed5ca7e4b4ea539017f1f5dae718c9fa1db36082ee7472",
+      "bytes": 25936
+    },
+    "evidencias/corrida_ef/F02_tendencias.png": {
+      "sha256": "d29e2dda477209170a91e281ea10d6f63fe1761c4dd7c5d1ce97e2c838816caf",
+      "bytes": 72803
+    },
+    "evidencias/corrida_ef/F03_departamentos.png": {
+      "sha256": "83f1fc9c6c3699e03e8e488ebbe08f36dd7a39630e322730924b64847299b65f",
+      "bytes": 48164
+    },
+    "evidencias/corrida_ef/F04_meses.png": {
+      "sha256": "b59a529192616ff5dd5e7228f369bb77f53c0d3441814782e7535f0976203033",
+      "bytes": 95502
+    },
+    "evidencias/corrida_ef/F05_correlaciones.png": {
+      "sha256": "9daa38552f9d25e8d75872c01299344423aefdb68f066ed6e0f134c4cde0e277",
+      "bytes": 48526
+    },
+    "evidencias/corrida_ef/F06_rendimiento.png": {
+      "sha256": "c14b25b1d076f02b1dfa0fa80d71ed301372380cd8e0e0d29f72cc65a17e7140",
+      "bytes": 31269
+    },
+    "evidencias/corrida_ef/F07_escala.png": {
+      "sha256": "b138ce5f05e2d817bcec3efeb53b0cd41850dc808d48d99349f79aeb04751cd6",
+      "bytes": 53551
+    },
     "evidencias/corrida_ef/fichas.csv": {
       "sha256": "96c199a4320dfabdfd1d67a9615fe5cd6c3166ea03c5e01d72651273c98184ee",
       "bytes": 122
@@ -257,6 +493,10 @@
     "evidencias/corrida_ef/fuentes.csv": {
       "sha256": "a1118cc796d339bdbd37431328b9a28742a1cfa5c693756defa249b432c8bc74",
       "bytes": 867
+    },
+    "evidencias/corrida_ef/MANIFIESTO_CORRIDA_SHA256.json": {
+      "sha256": "ca5d71ecefe82616f1fa4b23a62103b073962752907ed3e712cd8de60a1debd6",
+      "bytes": 2933
     },
     "evidencias/corrida_ef/mensual.csv": {
       "sha256": "ea9b5e8182cd7ba377bd38ef4dd745a3c597da012a75b4ae4eefdcba7ae38e0c",
@@ -270,6 +510,10 @@
       "sha256": "aec25d460df6af7d526a6ffc389de685348a2cea911123ae818e4612af85e4dc",
       "bytes": 379
     },
+    "evidencias/corrida_ef/plan_consulta_sql.txt": {
+      "sha256": "a3ca706d6c264470b2d2e3a164f8f1da01c96657d6617714c1a399bd55728398",
+      "bytes": 70931
+    },
     "evidencias/corrida_ef/plan_DF-P2.txt": {
       "sha256": "8e513500bc23f4d0ee3b62f1d438e9cf8dcc53b456fa90b935131d89b555bcd7",
       "bytes": 70579
@@ -281,10 +525,6 @@
     "evidencias/corrida_ef/plan_DF-P8.txt": {
       "sha256": "c3394e797371c63d45e5c2b43a7a5a644d0ea67c922f55dbb8351c27d0eb94e4",
       "bytes": 70579
-    },
-    "evidencias/corrida_ef/plan_consulta_sql.txt": {
-      "sha256": "a3ca706d6c264470b2d2e3a164f8f1da01c96657d6617714c1a399bd55728398",
-      "bytes": 70931
     },
     "evidencias/corrida_ef/plan_union_territorial.txt": {
       "sha256": "8b5283b8d0b27713a4b433e9e2c1cad8ed4ad89329404f78d2494dd0fead751a",
@@ -314,6 +554,38 @@
       "sha256": "2fef73d448b80cc56434315e51b1c9c99276c0817b435f43b3dc95329a06257c",
       "bytes": 3053
     },
+    "evidencias/MANIFIESTO_SHA256.json": {
+      "sha256": "e6468b525d12b1f5bb180d3731aa148d0e6bfb30b134ba58e1889e1e27ac7e18",
+      "bytes": 9639
+    },
+    "evidencias/README.md": {
+      "sha256": "bcfb476fb96ebb594d9c90ef8902a1dea578d89faa8951a18b345b817e02c3d6",
+      "bytes": 1459
+    },
+    "evidencias/referencia_recibida/anual.csv": {
+      "sha256": "188ecb31bf837abe859ddee1554265888bb8ed8dfbb25f26d93db39db357fe02",
+      "bytes": 392
+    },
+    "evidencias/referencia_recibida/calidad.csv": {
+      "sha256": "ff8cf3225f89e886a602c4a9c6e98e0c9b8700cc97d485bd0499f3611b5ab2e0",
+      "bytes": 364
+    },
+    "evidencias/referencia_recibida/conclusiones.txt": {
+      "sha256": "3fddd61e0349d701ecd5ef610d6fcb8657fad2bdfefe1cb1280c4b364d6c8dab",
+      "bytes": 1133
+    },
+    "evidencias/referencia_recibida/descriptivos.csv": {
+      "sha256": "38df3b98ae910f72224205562c5956bb3d2b4092525690da41a4b99036419d5a",
+      "bytes": 386
+    },
+    "evidencias/referencia_recibida/escala.csv": {
+      "sha256": "9a19938c270652a1bc4e42b0ad785de3d780217640b3eefe9343fec24a02fd80",
+      "bytes": 609
+    },
+    "evidencias/referencia_recibida/experimentos.csv": {
+      "sha256": "ba569fe50b12a153c4c532f49b79b4d4a1b526f3007c84a03cdef879143d3c5a",
+      "bytes": 791
+    },
     "evidencias/referencia_recibida/F01_atipicos.png": {
       "sha256": "3086b6864885bd6549ed5ca7e4b4ea539017f1f5dae718c9fa1db36082ee7472",
       "bytes": 25936
@@ -342,34 +614,6 @@
       "sha256": "8054a0f85b4d588c9fe1a965d526036e15e841a3736f51e2ded2360ab8123952",
       "bytes": 50702
     },
-    "evidencias/referencia_recibida/LEEME.txt": {
-      "sha256": "60427ccb89eb318417bd07bf1d90498289bc6357962584dce0d7027c2d178921",
-      "bytes": 1129
-    },
-    "evidencias/referencia_recibida/anual.csv": {
-      "sha256": "188ecb31bf837abe859ddee1554265888bb8ed8dfbb25f26d93db39db357fe02",
-      "bytes": 392
-    },
-    "evidencias/referencia_recibida/calidad.csv": {
-      "sha256": "ff8cf3225f89e886a602c4a9c6e98e0c9b8700cc97d485bd0499f3611b5ab2e0",
-      "bytes": 364
-    },
-    "evidencias/referencia_recibida/conclusiones.txt": {
-      "sha256": "3fddd61e0349d701ecd5ef610d6fcb8657fad2bdfefe1cb1280c4b364d6c8dab",
-      "bytes": 1133
-    },
-    "evidencias/referencia_recibida/descriptivos.csv": {
-      "sha256": "38df3b98ae910f72224205562c5956bb3d2b4092525690da41a4b99036419d5a",
-      "bytes": 386
-    },
-    "evidencias/referencia_recibida/escala.csv": {
-      "sha256": "9a19938c270652a1bc4e42b0ad785de3d780217640b3eefe9343fec24a02fd80",
-      "bytes": 609
-    },
-    "evidencias/referencia_recibida/experimentos.csv": {
-      "sha256": "ba569fe50b12a153c4c532f49b79b4d4a1b526f3007c84a03cdef879143d3c5a",
-      "bytes": 791
-    },
     "evidencias/referencia_recibida/fichas.csv": {
       "sha256": "96c199a4320dfabdfd1d67a9615fe5cd6c3166ea03c5e01d72651273c98184ee",
       "bytes": 122
@@ -377,6 +621,10 @@
     "evidencias/referencia_recibida/fuentes.csv": {
       "sha256": "952fe2024e97306daa96a2c6fea116b08b201e94e51e8864e4119e06b2cd7efe",
       "bytes": 661
+    },
+    "evidencias/referencia_recibida/LEEME.txt": {
+      "sha256": "60427ccb89eb318417bd07bf1d90498289bc6357962584dce0d7027c2d178921",
+      "bytes": 1129
     },
     "evidencias/referencia_recibida/mensual.csv": {
       "sha256": "ea9b5e8182cd7ba377bd38ef4dd745a3c597da012a75b4ae4eefdcba7ae38e0c",
@@ -415,24 +663,36 @@
       "bytes": 507909
     },
     "presentacion/Guion_Sustentacion.pdf": {
-      "sha256": "48a55d6a23a08653a1e92b7f86d80182499c3506c3a43c3ed1f02260cdfe12f5",
-      "bytes": 62685
+      "sha256": "4a91458917ac83198e20ceb34d556cea5725a79b4e1ad16056b35ad4637a8fab",
+      "bytes": 62814
     },
     "presentacion/Preguntas_y_Respuestas.pdf": {
-      "sha256": "818b5ea07d4529815ecf80d816e029cdbaec6e478396ff4bb5fc984450e979d3",
-      "bytes": 64600
+      "sha256": "258a651525263c7b410e9922821a6e982a2d58829b9c3803cc8178853fa79732",
+      "bytes": 64645
     },
     "presentacion/Presentacion_Examen_Final.pptx": {
-      "sha256": "0e40dc05f0782641f87269a9074c4d5c274f953696a7a078cc14eb96fcb7a68c",
-      "bytes": 88079
+      "sha256": "081c6686b7f69ad2f1eafbfca5b41c630bcc2c1e0412640418816cab15ffae5e",
+      "bytes": 88309
+    },
+    "README.md": {
+      "sha256": "a30b24b07ffdc8046d9e388092e17ceb794c038cbed2a3c5fb1b9be04a256bdb",
+      "bytes": 6928
     },
     "requirements.txt": {
       "sha256": "2ce356bfb1980855044d12170ada27618d43835124691dbca3fc09efbcb22e30",
       "bytes": 150
     },
+    "scripts/ejecutar_etl_bi.ps1": {
+      "sha256": "bc5e1ab33a6937d130a4307337f70e06689c8b0fc2c63e087a76f0759e3b80d2",
+      "bytes": 1464
+    },
     "scripts/ejecutar_notebook.py": {
       "sha256": "3038b3926d2ee96891e5da5467a91a9bc2488d9241c521e41e0ff4bd0dc02da8",
       "bytes": 2936
+    },
+    "scripts/restaurar_bi_localdb.ps1": {
+      "sha256": "b0b5502f00ad6b672fc8d4c380371b9c21b852a8a63c2d2c4c09f9542fec2efa",
+      "bytes": 4820
     },
     "scripts/verificar_resultados.py": {
       "sha256": "e431abdd84e0da2b21cf1e44fa915e5b2de763f31fd7d583101e1a3a3fa267cd",
@@ -442,9 +702,37 @@
       "sha256": "062bc42fe6eca1dc35df07fedef7b0e1da1cdce979294fc344738fbbc05eff8b",
       "bytes": 223
     },
+    "sql/bi/00_crear_bases_ddl.sql": {
+      "sha256": "f21056b6ed933d903e3d769c96d4b077de494866c8486510e75092761f31761d",
+      "bytes": 516
+    },
+    "sql/bi/01_Farmacia_DB_esquema.sql": {
+      "sha256": "0e25e31a93337b40d0a3e8452ac1bf706644f5d78619a19543998c8fec93b9d7",
+      "bytes": 28658
+    },
+    "sql/bi/02_DM_Farmacia_esquema.sql": {
+      "sha256": "3728cf8d8a6a94f726b225d165d6e0e9aa5c3766140588eef2e4230cbae510ad",
+      "bytes": 25050
+    },
+    "sql/bi/20_validar_origen_dm.sql": {
+      "sha256": "07488ecd424db0d7b617e8c0767a462ee61f1d963d152cc9523b524d4e66b8c9",
+      "bytes": 4326
+    },
+    "sql/bi/25_ejecutar_etl_laboratorio.sql": {
+      "sha256": "1eb796cbda62f1efe841aa5a1fc8492113be4beea34f0e75f0e592a4cfad855d",
+      "bytes": 2951
+    },
+    "sql/bi/30_referencia_kpi.sql": {
+      "sha256": "c373f4e17eb041c7e162d4dbac915eeebff8db73636f917c8ceacc54e4a846b8",
+      "bytes": 3410
+    },
     "sql/inspeccion_datamart.sql": {
       "sha256": "3639793d9c8184de32165c60670eddb0c474d4c46cf724f6170bf9cff1bf1678",
       "bytes": 1209
+    },
+    "VERSION": {
+      "sha256": "054f1b2a582d50bf540ae9c4522af616e94b6b6d6a8797c3855e27314a0c4192",
+      "bytes": 20
     }
   },
   "paginas": {
@@ -494,13 +782,26 @@
       48,
       66
     ],
-    "paginas_totales": 66
+    "paginas_totales": 70,
+    "bi_restauracion": 67,
+    "bi_conciliacion": 68,
+    "bi_automatizacion": 69,
+    "bi_kpi": 70
   },
-  "bi_experimental": "pendiente por falta de artefactos ejecutables",
+  "bi_experimental": {
+    "restauracion": "verificada y ejecutada; copias aisladas",
+    "conciliacion": "tres hechos en copia ETL",
+    "automatizacion": "dos ejecuciones programadas SQL; SSIS no completó carga",
+    "kpi": "referencia SQL; SSAS y Power BI sin ejecución"
+  },
   "alcance_huellas": "Se excluyen el propio manifiesto, .git y cachés de Python.",
   "visibilidad_remota": "private",
-  "commit_version_sha": "3fe503c17f9e480e634aea486fb272e110b6bc5e",
   "commit_original_local_sha": "5427dddeb086533172217d56d283443b16923a07",
-  "referencia_saneada": "refs/tags/ef-2026.2-g7-v1",
-  "estado": "Entrega sincronizada con la copia saneada. El original se conserva localmente."
+  "referencia_saneada": "refs/tags/ef-2026.2-g7-bi-v2",
+  "estado": "Actualización BI con restauración, conciliación y carga SQL programada. SSIS nativo y cotejo OLAP pendientes.",
+  "referencia_big_data": {
+    "etiqueta": "ef-2026.2-g7-v1",
+    "commit_sha": "3fe503c17f9e480e634aea486fb272e110b6bc5e",
+    "corrida": "20261203T224659357822Z"
+  }
 }

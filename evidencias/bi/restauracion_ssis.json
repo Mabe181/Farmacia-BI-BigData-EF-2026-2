@@ -1,0 +1,39 @@
+{
+  "motor": "17.0.4025.3",
+  "edicion": "Express Edition (64-bit)",
+  "modalidad": "SQL Server 2025 LocalDB aislado",
+  "backup": {
+    "DM_Farmacia": {
+      "nombre": "DM_Farmacia",
+      "version_interna": 998,
+      "version_sql": "17.0.1000",
+      "fecha_backup_local": "2026-10-23 19:21:01",
+      "checksum_backup": false,
+      "marca_danado": false,
+      "archivos": [
+        {
+          "logico": "DM_Farmacia",
+          "tipo": "D",
+          "bytes": 75497472
+        },
+        {
+          "logico": "DM_Farmacia_log",
+          "tipo": "L",
+          "bytes": 75497472
+        }
+      ]
+    }
+  },
+  "restauraciones": [
+    {
+      "base": "Farmacia_EF_SSIS",
+      "origen_backup": "DM_Farmacia",
+      "verifyonly": "correcto",
+      "checkdb": "sin errores reportados",
+      "estado": "ONLINE",
+      "solo_lectura": false,
+      "segundos": 0.4287
+    }
+  ],
+  "utc": "2026-12-03T23:48:23.2039613Z"
+}
